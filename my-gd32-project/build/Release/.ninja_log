@@ -45,3 +45,12 @@
 288	809	8186911185149632	D:/GD32/IPK_TinyML/my-gd32-project/build/Release/my-gd32-project.hex	23198547801a754f
 288	809	8186911185149632	D:/GD32/IPK_TinyML/my-gd32-project/build/Release/my-gd32-project.bin	23198547801a754f
 288	809	8186911185149632	D:/GD32/IPK_TinyML/my-gd32-project/build/Release/my-gd32-project.lst	23198547801a754f
+2	88	8186916943546855	D:/GD32/IPK_TinyML/my-gd32-project/build/Release/CMakeFiles/cmake.verify_globs	fa5563db8fd5ba9d
+89	276	8186916944417966	CMakeFiles/my-gd32-project.elf.dir/src/main.c.obj	d2ac5be6e01d8de2
+276	682	8186916949868973	my-gd32-project.elf	23198547801a754f
+276	682	8186916949868973	my-gd32-project.hex	23198547801a754f
+276	682	8186916949868973	my-gd32-project.bin	23198547801a754f
+276	682	8186916949868973	my-gd32-project.lst	23198547801a754f
+276	682	8186916949868973	D:/GD32/IPK_TinyML/my-gd32-project/build/Release/my-gd32-project.hex	23198547801a754f
+276	682	8186916949868973	D:/GD32/IPK_TinyML/my-gd32-project/build/Release/my-gd32-project.bin	23198547801a754f
+276	682	8186916949868973	D:/GD32/IPK_TinyML/my-gd32-project/build/Release/my-gd32-project.lst	23198547801a754f

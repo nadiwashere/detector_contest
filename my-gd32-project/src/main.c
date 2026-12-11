@@ -6,36 +6,14 @@
 #define LED_PORT GPIOA
 #define LED_PIN  GPIO_PIN_1
 
-// Задержка в миллисекундах
-static void delay_ms(uint32_t ms)
-{
-    SysTick->LOAD =
-        SystemCoreClock / 1000U - 1U;
+#define BTN_PORT GPIOA
+#define BTN_PIN  GPIO_PIN_12
 
-    SysTick->VAL = 0;
-
-    SysTick->CTRL =
-        SysTick_CTRL_CLKSOURCE_Msk |
-        SysTick_CTRL_ENABLE_Msk;
-
-    while (ms--)
-    {
-        while (!(SysTick->CTRL &
-                 SysTick_CTRL_COUNTFLAG_Msk))
-        {
-        }
-    }
-
-    SysTick->CTRL = 0;
-}
-
-// Инициализация светодиода
-static void led_init(void)
+static void hardware_init(void)
 {
     rcu_periph_clock_enable(RCU_GPIOA);
 
-    gpio_bit_reset(LED_PORT, LED_PIN);
-
+    // LED configuration
     gpio_mode_set(
         LED_PORT,
         GPIO_MODE_OUTPUT,
@@ -49,21 +27,33 @@ static void led_init(void)
         GPIO_OSPEED_2MHZ,
         LED_PIN
     );
+
+    gpio_bit_reset(LED_PORT, LED_PIN);
+
+    // Button configuration
+    gpio_mode_set(
+        BTN_PORT,
+        GPIO_MODE_INPUT,
+        GPIO_PUPD_PULLUP,
+        BTN_PIN
+    );
 }
 
-// Основная программа
 int main(void)
 {
     SystemCoreClockUpdate();
-
-    led_init();
+    hardware_init();
 
     while (1)
     {
-        gpio_bit_set(LED_PORT, LED_PIN);
-        delay_ms(500);
-
-        gpio_bit_reset(LED_PORT, LED_PIN);
-        delay_ms(500);
+        if (gpio_input_bit_get(
+                BTN_PORT, BTN_PIN) == RESET)
+        {
+            gpio_bit_set(LED_PORT, LED_PIN);
+        }
+        else
+        {
+            gpio_bit_reset(LED_PORT, LED_PIN);
+        }
     }
 }
