@@ -1,6 +1,12 @@
 [
 {
   "directory": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release",
+  "command": "C:\\Users\\holodovana\\AppData\\Local\\gd32\\toolchains\\arm-none-eabi-gcc\\15.2.1\\bin\\arm-none-eabi-gcc.exe -DGD32L233 -DGD32L23x -DNDEBUG -DUSE_STDPERIPH_DRIVER -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Include -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Include -ID:/GD32/IPK_TinyML/my-gd32-project/inc -mcpu=cortex-m23 -mthumb -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -std=gnu11 -O0 -g -o CMakeFiles\\my-gd32-project.elf.dir\\src\\tinyml.c.obj -c D:\\GD32\\IPK_TinyML\\my-gd32-project\\src\\tinyml.c",
+  "file": "D:/GD32/IPK_TinyML/my-gd32-project/src/tinyml.c",
+  "output": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release/CMakeFiles/my-gd32-project.elf.dir/src/tinyml.c.obj"
+},
+{
+  "directory": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release",
   "command": "C:\\Users\\holodovana\\AppData\\Local\\gd32\\toolchains\\arm-none-eabi-gcc\\15.2.1\\bin\\arm-none-eabi-gcc.exe -DGD32L233 -DGD32L23x -DNDEBUG -DUSE_STDPERIPH_DRIVER -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Include -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Include -ID:/GD32/IPK_TinyML/my-gd32-project/inc -mcpu=cortex-m23 -mthumb -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -std=gnu11 -O0 -g -o CMakeFiles\\my-gd32-project.elf.dir\\src\\systick.c.obj -c D:\\GD32\\IPK_TinyML\\my-gd32-project\\src\\systick.c",
   "file": "D:/GD32/IPK_TinyML/my-gd32-project/src/systick.c",
   "output": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release/CMakeFiles/my-gd32-project.elf.dir/src/systick.c.obj"

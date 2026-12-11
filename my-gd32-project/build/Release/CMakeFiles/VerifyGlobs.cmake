@@ -168,6 +168,7 @@ set(OLD_GLOB
   "D:/GD32/IPK_TinyML/my-gd32-project/src/gd32l23x_it.c"
   "D:/GD32/IPK_TinyML/my-gd32-project/src/main.c"
   "D:/GD32/IPK_TinyML/my-gd32-project/src/systick.c"
+  "D:/GD32/IPK_TinyML/my-gd32-project/src/tinyml.c"
   )
 if(NOT "${NEW_GLOB}" STREQUAL "${OLD_GLOB}")
   message("-- GLOB mismatch!")
