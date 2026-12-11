@@ -1,0 +1,3 @@
+D:/GD32/IPK_TinyML/my-gd32-project/build/Release/CMakeFiles/my-gd32-project.elf.dir
+D:/GD32/IPK_TinyML/my-gd32-project/build/Release/CMakeFiles/edit_cache.dir
+D:/GD32/IPK_TinyML/my-gd32-project/build/Release/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,230 @@
+[
+{
+  "directory": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release",
+  "command": "C:\\Users\\holodovana\\AppData\\Local\\gd32\\toolchains\\arm-none-eabi-gcc\\15.2.1\\bin\\arm-none-eabi-gcc.exe -DGD32L233 -DGD32L23x -DNDEBUG -DUSE_STDPERIPH_DRIVER -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Include -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Include -ID:/GD32/IPK_TinyML/my-gd32-project/inc -mcpu=cortex-m23 -mthumb -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -std=gnu11 -O0 -g -o CMakeFiles\\my-gd32-project.elf.dir\\src\\systick.c.obj -c D:\\GD32\\IPK_TinyML\\my-gd32-project\\src\\systick.c",
+  "file": "D:/GD32/IPK_TinyML/my-gd32-project/src/systick.c",
+  "output": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release/CMakeFiles/my-gd32-project.elf.dir/src/systick.c.obj"
+},
+{
+  "directory": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release",
+  "command": "C:\\Users\\holodovana\\AppData\\Local\\gd32\\toolchains\\arm-none-eabi-gcc\\15.2.1\\bin\\arm-none-eabi-gcc.exe -DGD32L233 -DGD32L23x -DNDEBUG -DUSE_STDPERIPH_DRIVER -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Include -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Include -ID:/GD32/IPK_TinyML/my-gd32-project/inc -mcpu=cortex-m23 -mthumb -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -std=gnu11 -O0 -g -o CMakeFiles\\my-gd32-project.elf.dir\\src\\main.c.obj -c D:\\GD32\\IPK_TinyML\\my-gd32-project\\src\\main.c",
+  "file": "D:/GD32/IPK_TinyML/my-gd32-project/src/main.c",
+  "output": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release/CMakeFiles/my-gd32-project.elf.dir/src/main.c.obj"
+},
+{
+  "directory": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release",
+  "command": "C:\\Users\\holodovana\\AppData\\Local\\gd32\\toolchains\\arm-none-eabi-gcc\\15.2.1\\bin\\arm-none-eabi-gcc.exe -DGD32L233 -DGD32L23x -DNDEBUG -DUSE_STDPERIPH_DRIVER -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Include -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Include -ID:/GD32/IPK_TinyML/my-gd32-project/inc -mcpu=cortex-m23 -mthumb -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -std=gnu11 -O0 -g -o CMakeFiles\\my-gd32-project.elf.dir\\src\\gd32l23x_it.c.obj -c D:\\GD32\\IPK_TinyML\\my-gd32-project\\src\\gd32l23x_it.c",
+  "file": "D:/GD32/IPK_TinyML/my-gd32-project/src/gd32l23x_it.c",
+  "output": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release/CMakeFiles/my-gd32-project.elf.dir/src/gd32l23x_it.c.obj"
+},
+{
+  "directory": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release",
+  "command": "C:\\Users\\holodovana\\AppData\\Local\\gd32\\toolchains\\arm-none-eabi-gcc\\15.2.1\\bin\\arm-none-eabi-gcc.exe -DGD32L233 -DGD32L23x -DNDEBUG -DUSE_STDPERIPH_DRIVER -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Include -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Include -ID:/GD32/IPK_TinyML/my-gd32-project/inc -mcpu=cortex-m23 -mthumb -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -std=gnu11 -O0 -g -o CMakeFiles\\my-gd32-project.elf.dir\\src\\gd32l23x_eval.c.obj -c D:\\GD32\\IPK_TinyML\\my-gd32-project\\src\\gd32l23x_eval.c",
+  "file": "D:/GD32/IPK_TinyML/my-gd32-project/src/gd32l23x_eval.c",
+  "output": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release/CMakeFiles/my-gd32-project.elf.dir/src/gd32l23x_eval.c.obj"
+},
+{
+  "directory": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release",
+  "command": "C:\\Users\\holodovana\\AppData\\Local\\gd32\\toolchains\\arm-none-eabi-gcc\\15.2.1\\bin\\arm-none-eabi-gcc.exe -DGD32L233 -DGD32L23x -DNDEBUG -DUSE_STDPERIPH_DRIVER -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Include -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Include -ID:/GD32/IPK_TinyML/my-gd32-project/inc -mcpu=cortex-m23 -mthumb -x assembler-with-cpp -O3 -DNDEBUG -o CMakeFiles\\my-gd32-project.elf.dir\\gcc_startup\\startup_gd32l233.S.obj -c D:\\GD32\\IPK_TinyML\\my-gd32-project\\gcc_startup\\startup_gd32l233.S",
+  "file": "D:/GD32/IPK_TinyML/my-gd32-project/gcc_startup/startup_gd32l233.S",
+  "output": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release/CMakeFiles/my-gd32-project.elf.dir/gcc_startup/startup_gd32l233.S.obj"
+},
+{
+  "directory": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release",
+  "command": "C:\\Users\\holodovana\\AppData\\Local\\gd32\\toolchains\\arm-none-eabi-gcc\\15.2.1\\bin\\arm-none-eabi-gcc.exe -DGD32L233 -DGD32L23x -DNDEBUG -DUSE_STDPERIPH_DRIVER -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Include -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Include -ID:/GD32/IPK_TinyML/my-gd32-project/inc -mcpu=cortex-m23 -mthumb -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -std=gnu11 -O0 -g -o CMakeFiles\\my-gd32-project.elf.dir\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_wwdgt.c.obj -c D:\\GD32\\IPK_TinyML\\my-gd32-project\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_wwdgt.c",
+  "file": "D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_wwdgt.c",
+  "output": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release/CMakeFiles/my-gd32-project.elf.dir/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_wwdgt.c.obj"
+},
+{
+  "directory": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release",
+  "command": "C:\\Users\\holodovana\\AppData\\Local\\gd32\\toolchains\\arm-none-eabi-gcc\\15.2.1\\bin\\arm-none-eabi-gcc.exe -DGD32L233 -DGD32L23x -DNDEBUG -DUSE_STDPERIPH_DRIVER -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Include -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Include -ID:/GD32/IPK_TinyML/my-gd32-project/inc -mcpu=cortex-m23 -mthumb -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -std=gnu11 -O0 -g -o CMakeFiles\\my-gd32-project.elf.dir\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_vref.c.obj -c D:\\GD32\\IPK_TinyML\\my-gd32-project\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_vref.c",
+  "file": "D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_vref.c",
+  "output": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release/CMakeFiles/my-gd32-project.elf.dir/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_vref.c.obj"
+},
+{
+  "directory": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release",
+  "command": "C:\\Users\\holodovana\\AppData\\Local\\gd32\\toolchains\\arm-none-eabi-gcc\\15.2.1\\bin\\arm-none-eabi-gcc.exe -DGD32L233 -DGD32L23x -DNDEBUG -DUSE_STDPERIPH_DRIVER -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Include -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Include -ID:/GD32/IPK_TinyML/my-gd32-project/inc -mcpu=cortex-m23 -mthumb -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -std=gnu11 -O0 -g -o CMakeFiles\\my-gd32-project.elf.dir\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_usart.c.obj -c D:\\GD32\\IPK_TinyML\\my-gd32-project\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_usart.c",
+  "file": "D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_usart.c",
+  "output": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release/CMakeFiles/my-gd32-project.elf.dir/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_usart.c.obj"
+},
+{
+  "directory": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release",
+  "command": "C:\\Users\\holodovana\\AppData\\Local\\gd32\\toolchains\\arm-none-eabi-gcc\\15.2.1\\bin\\arm-none-eabi-gcc.exe -DGD32L233 -DGD32L23x -DNDEBUG -DUSE_STDPERIPH_DRIVER -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Include -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Include -ID:/GD32/IPK_TinyML/my-gd32-project/inc -mcpu=cortex-m23 -mthumb -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -std=gnu11 -O0 -g -o CMakeFiles\\my-gd32-project.elf.dir\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_trng.c.obj -c D:\\GD32\\IPK_TinyML\\my-gd32-project\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_trng.c",
+  "file": "D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_trng.c",
+  "output": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release/CMakeFiles/my-gd32-project.elf.dir/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_trng.c.obj"
+},
+{
+  "directory": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release",
+  "command": "C:\\Users\\holodovana\\AppData\\Local\\gd32\\toolchains\\arm-none-eabi-gcc\\15.2.1\\bin\\arm-none-eabi-gcc.exe -DGD32L233 -DGD32L23x -DNDEBUG -DUSE_STDPERIPH_DRIVER -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Include -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Include -ID:/GD32/IPK_TinyML/my-gd32-project/inc -mcpu=cortex-m23 -mthumb -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -std=gnu11 -O0 -g -o CMakeFiles\\my-gd32-project.elf.dir\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_timer.c.obj -c D:\\GD32\\IPK_TinyML\\my-gd32-project\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_timer.c",
+  "file": "D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_timer.c",
+  "output": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release/CMakeFiles/my-gd32-project.elf.dir/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_timer.c.obj"
+},
+{
+  "directory": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release",
+  "command": "C:\\Users\\holodovana\\AppData\\Local\\gd32\\toolchains\\arm-none-eabi-gcc\\15.2.1\\bin\\arm-none-eabi-gcc.exe -DGD32L233 -DGD32L23x -DNDEBUG -DUSE_STDPERIPH_DRIVER -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Include -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Include -ID:/GD32/IPK_TinyML/my-gd32-project/inc -mcpu=cortex-m23 -mthumb -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -std=gnu11 -O0 -g -o CMakeFiles\\my-gd32-project.elf.dir\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_syscfg.c.obj -c D:\\GD32\\IPK_TinyML\\my-gd32-project\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_syscfg.c",
+  "file": "D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_syscfg.c",
+  "output": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release/CMakeFiles/my-gd32-project.elf.dir/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_syscfg.c.obj"
+},
+{
+  "directory": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release",
+  "command": "C:\\Users\\holodovana\\AppData\\Local\\gd32\\toolchains\\arm-none-eabi-gcc\\15.2.1\\bin\\arm-none-eabi-gcc.exe -DGD32L233 -DGD32L23x -DNDEBUG -DUSE_STDPERIPH_DRIVER -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Include -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Include -ID:/GD32/IPK_TinyML/my-gd32-project/inc -mcpu=cortex-m23 -mthumb -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -std=gnu11 -O0 -g -o CMakeFiles\\my-gd32-project.elf.dir\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_spi.c.obj -c D:\\GD32\\IPK_TinyML\\my-gd32-project\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_spi.c",
+  "file": "D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_spi.c",
+  "output": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release/CMakeFiles/my-gd32-project.elf.dir/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_spi.c.obj"
+},
+{
+  "directory": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release",
+  "command": "C:\\Users\\holodovana\\AppData\\Local\\gd32\\toolchains\\arm-none-eabi-gcc\\15.2.1\\bin\\arm-none-eabi-gcc.exe -DGD32L233 -DGD32L23x -DNDEBUG -DUSE_STDPERIPH_DRIVER -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Include -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Include -ID:/GD32/IPK_TinyML/my-gd32-project/inc -mcpu=cortex-m23 -mthumb -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -std=gnu11 -O0 -g -o CMakeFiles\\my-gd32-project.elf.dir\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_slcd.c.obj -c D:\\GD32\\IPK_TinyML\\my-gd32-project\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_slcd.c",
+  "file": "D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_slcd.c",
+  "output": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release/CMakeFiles/my-gd32-project.elf.dir/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_slcd.c.obj"
+},
+{
+  "directory": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release",
+  "command": "C:\\Users\\holodovana\\AppData\\Local\\gd32\\toolchains\\arm-none-eabi-gcc\\15.2.1\\bin\\arm-none-eabi-gcc.exe -DGD32L233 -DGD32L23x -DNDEBUG -DUSE_STDPERIPH_DRIVER -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Include -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Include -ID:/GD32/IPK_TinyML/my-gd32-project/inc -mcpu=cortex-m23 -mthumb -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -std=gnu11 -O0 -g -o CMakeFiles\\my-gd32-project.elf.dir\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_rtc.c.obj -c D:\\GD32\\IPK_TinyML\\my-gd32-project\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_rtc.c",
+  "file": "D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_rtc.c",
+  "output": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release/CMakeFiles/my-gd32-project.elf.dir/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_rtc.c.obj"
+},
+{
+  "directory": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release",
+  "command": "C:\\Users\\holodovana\\AppData\\Local\\gd32\\toolchains\\arm-none-eabi-gcc\\15.2.1\\bin\\arm-none-eabi-gcc.exe -DGD32L233 -DGD32L23x -DNDEBUG -DUSE_STDPERIPH_DRIVER -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Include -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Include -ID:/GD32/IPK_TinyML/my-gd32-project/inc -mcpu=cortex-m23 -mthumb -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -std=gnu11 -O0 -g -o CMakeFiles\\my-gd32-project.elf.dir\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_rcu.c.obj -c D:\\GD32\\IPK_TinyML\\my-gd32-project\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_rcu.c",
+  "file": "D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_rcu.c",
+  "output": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release/CMakeFiles/my-gd32-project.elf.dir/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_rcu.c.obj"
+},
+{
+  "directory": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release",
+  "command": "C:\\Users\\holodovana\\AppData\\Local\\gd32\\toolchains\\arm-none-eabi-gcc\\15.2.1\\bin\\arm-none-eabi-gcc.exe -DGD32L233 -DGD32L23x -DNDEBUG -DUSE_STDPERIPH_DRIVER -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Include -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Include -ID:/GD32/IPK_TinyML/my-gd32-project/inc -mcpu=cortex-m23 -mthumb -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -std=gnu11 -O0 -g -o CMakeFiles\\my-gd32-project.elf.dir\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_pmu.c.obj -c D:\\GD32\\IPK_TinyML\\my-gd32-project\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_pmu.c",
+  "file": "D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_pmu.c",
+  "output": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release/CMakeFiles/my-gd32-project.elf.dir/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_pmu.c.obj"
+},
+{
+  "directory": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release",
+  "command": "C:\\Users\\holodovana\\AppData\\Local\\gd32\\toolchains\\arm-none-eabi-gcc\\15.2.1\\bin\\arm-none-eabi-gcc.exe -DGD32L233 -DGD32L23x -DNDEBUG -DUSE_STDPERIPH_DRIVER -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Include -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Include -ID:/GD32/IPK_TinyML/my-gd32-project/inc -mcpu=cortex-m23 -mthumb -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -std=gnu11 -O0 -g -o CMakeFiles\\my-gd32-project.elf.dir\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_misc.c.obj -c D:\\GD32\\IPK_TinyML\\my-gd32-project\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_misc.c",
+  "file": "D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_misc.c",
+  "output": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release/CMakeFiles/my-gd32-project.elf.dir/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_misc.c.obj"
+},
+{
+  "directory": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release",
+  "command": "C:\\Users\\holodovana\\AppData\\Local\\gd32\\toolchains\\arm-none-eabi-gcc\\15.2.1\\bin\\arm-none-eabi-gcc.exe -DGD32L233 -DGD32L23x -DNDEBUG -DUSE_STDPERIPH_DRIVER -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Include -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Include -ID:/GD32/IPK_TinyML/my-gd32-project/inc -mcpu=cortex-m23 -mthumb -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -std=gnu11 -O0 -g -o CMakeFiles\\my-gd32-project.elf.dir\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_lpuart.c.obj -c D:\\GD32\\IPK_TinyML\\my-gd32-project\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_lpuart.c",
+  "file": "D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_lpuart.c",
+  "output": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release/CMakeFiles/my-gd32-project.elf.dir/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_lpuart.c.obj"
+},
+{
+  "directory": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release",
+  "command": "C:\\Users\\holodovana\\AppData\\Local\\gd32\\toolchains\\arm-none-eabi-gcc\\15.2.1\\bin\\arm-none-eabi-gcc.exe -DGD32L233 -DGD32L23x -DNDEBUG -DUSE_STDPERIPH_DRIVER -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Include -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Include -ID:/GD32/IPK_TinyML/my-gd32-project/inc -mcpu=cortex-m23 -mthumb -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -std=gnu11 -O0 -g -o CMakeFiles\\my-gd32-project.elf.dir\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_lptimer.c.obj -c D:\\GD32\\IPK_TinyML\\my-gd32-project\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_lptimer.c",
+  "file": "D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_lptimer.c",
+  "output": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release/CMakeFiles/my-gd32-project.elf.dir/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_lptimer.c.obj"
+},
+{
+  "directory": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release",
+  "command": "C:\\Users\\holodovana\\AppData\\Local\\gd32\\toolchains\\arm-none-eabi-gcc\\15.2.1\\bin\\arm-none-eabi-gcc.exe -DGD32L233 -DGD32L23x -DNDEBUG -DUSE_STDPERIPH_DRIVER -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Include -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Include -ID:/GD32/IPK_TinyML/my-gd32-project/inc -mcpu=cortex-m23 -mthumb -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -std=gnu11 -O0 -g -o CMakeFiles\\my-gd32-project.elf.dir\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_i2c.c.obj -c D:\\GD32\\IPK_TinyML\\my-gd32-project\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_i2c.c",
+  "file": "D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_i2c.c",
+  "output": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release/CMakeFiles/my-gd32-project.elf.dir/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_i2c.c.obj"
+},
+{
+  "directory": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release",
+  "command": "C:\\Users\\holodovana\\AppData\\Local\\gd32\\toolchains\\arm-none-eabi-gcc\\15.2.1\\bin\\arm-none-eabi-gcc.exe -DGD32L233 -DGD32L23x -DNDEBUG -DUSE_STDPERIPH_DRIVER -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Include -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Include -ID:/GD32/IPK_TinyML/my-gd32-project/inc -mcpu=cortex-m23 -mthumb -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -std=gnu11 -O0 -g -o CMakeFiles\\my-gd32-project.elf.dir\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_gpio.c.obj -c D:\\GD32\\IPK_TinyML\\my-gd32-project\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_gpio.c",
+  "file": "D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_gpio.c",
+  "output": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release/CMakeFiles/my-gd32-project.elf.dir/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_gpio.c.obj"
+},
+{
+  "directory": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release",
+  "command": "C:\\Users\\holodovana\\AppData\\Local\\gd32\\toolchains\\arm-none-eabi-gcc\\15.2.1\\bin\\arm-none-eabi-gcc.exe -DGD32L233 -DGD32L23x -DNDEBUG -DUSE_STDPERIPH_DRIVER -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Include -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Include -ID:/GD32/IPK_TinyML/my-gd32-project/inc -mcpu=cortex-m23 -mthumb -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -std=gnu11 -O0 -g -o CMakeFiles\\my-gd32-project.elf.dir\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_fwdgt.c.obj -c D:\\GD32\\IPK_TinyML\\my-gd32-project\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_fwdgt.c",
+  "file": "D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_fwdgt.c",
+  "output": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release/CMakeFiles/my-gd32-project.elf.dir/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_fwdgt.c.obj"
+},
+{
+  "directory": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release",
+  "command": "C:\\Users\\holodovana\\AppData\\Local\\gd32\\toolchains\\arm-none-eabi-gcc\\15.2.1\\bin\\arm-none-eabi-gcc.exe -DGD32L233 -DGD32L23x -DNDEBUG -DUSE_STDPERIPH_DRIVER -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Include -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Include -ID:/GD32/IPK_TinyML/my-gd32-project/inc -mcpu=cortex-m23 -mthumb -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -std=gnu11 -O0 -g -o CMakeFiles\\my-gd32-project.elf.dir\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_fmc.c.obj -c D:\\GD32\\IPK_TinyML\\my-gd32-project\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_fmc.c",
+  "file": "D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_fmc.c",
+  "output": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release/CMakeFiles/my-gd32-project.elf.dir/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_fmc.c.obj"
+},
+{
+  "directory": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release",
+  "command": "C:\\Users\\holodovana\\AppData\\Local\\gd32\\toolchains\\arm-none-eabi-gcc\\15.2.1\\bin\\arm-none-eabi-gcc.exe -DGD32L233 -DGD32L23x -DNDEBUG -DUSE_STDPERIPH_DRIVER -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Include -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Include -ID:/GD32/IPK_TinyML/my-gd32-project/inc -mcpu=cortex-m23 -mthumb -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -std=gnu11 -O0 -g -o CMakeFiles\\my-gd32-project.elf.dir\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_exti.c.obj -c D:\\GD32\\IPK_TinyML\\my-gd32-project\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_exti.c",
+  "file": "D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_exti.c",
+  "output": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release/CMakeFiles/my-gd32-project.elf.dir/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_exti.c.obj"
+},
+{
+  "directory": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release",
+  "command": "C:\\Users\\holodovana\\AppData\\Local\\gd32\\toolchains\\arm-none-eabi-gcc\\15.2.1\\bin\\arm-none-eabi-gcc.exe -DGD32L233 -DGD32L23x -DNDEBUG -DUSE_STDPERIPH_DRIVER -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Include -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Include -ID:/GD32/IPK_TinyML/my-gd32-project/inc -mcpu=cortex-m23 -mthumb -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -std=gnu11 -O0 -g -o CMakeFiles\\my-gd32-project.elf.dir\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_dma.c.obj -c D:\\GD32\\IPK_TinyML\\my-gd32-project\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_dma.c",
+  "file": "D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_dma.c",
+  "output": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release/CMakeFiles/my-gd32-project.elf.dir/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_dma.c.obj"
+},
+{
+  "directory": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release",
+  "command": "C:\\Users\\holodovana\\AppData\\Local\\gd32\\toolchains\\arm-none-eabi-gcc\\15.2.1\\bin\\arm-none-eabi-gcc.exe -DGD32L233 -DGD32L23x -DNDEBUG -DUSE_STDPERIPH_DRIVER -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Include -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Include -ID:/GD32/IPK_TinyML/my-gd32-project/inc -mcpu=cortex-m23 -mthumb -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -std=gnu11 -O0 -g -o CMakeFiles\\my-gd32-project.elf.dir\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_dbg.c.obj -c D:\\GD32\\IPK_TinyML\\my-gd32-project\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_dbg.c",
+  "file": "D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_dbg.c",
+  "output": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release/CMakeFiles/my-gd32-project.elf.dir/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_dbg.c.obj"
+},
+{
+  "directory": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release",
+  "command": "C:\\Users\\holodovana\\AppData\\Local\\gd32\\toolchains\\arm-none-eabi-gcc\\15.2.1\\bin\\arm-none-eabi-gcc.exe -DGD32L233 -DGD32L23x -DNDEBUG -DUSE_STDPERIPH_DRIVER -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Include -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Include -ID:/GD32/IPK_TinyML/my-gd32-project/inc -mcpu=cortex-m23 -mthumb -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -std=gnu11 -O0 -g -o CMakeFiles\\my-gd32-project.elf.dir\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_dac.c.obj -c D:\\GD32\\IPK_TinyML\\my-gd32-project\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_dac.c",
+  "file": "D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_dac.c",
+  "output": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release/CMakeFiles/my-gd32-project.elf.dir/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_dac.c.obj"
+},
+{
+  "directory": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release",
+  "command": "C:\\Users\\holodovana\\AppData\\Local\\gd32\\toolchains\\arm-none-eabi-gcc\\15.2.1\\bin\\arm-none-eabi-gcc.exe -DGD32L233 -DGD32L23x -DNDEBUG -DUSE_STDPERIPH_DRIVER -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Include -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Include -ID:/GD32/IPK_TinyML/my-gd32-project/inc -mcpu=cortex-m23 -mthumb -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -std=gnu11 -O0 -g -o CMakeFiles\\my-gd32-project.elf.dir\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_ctc.c.obj -c D:\\GD32\\IPK_TinyML\\my-gd32-project\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_ctc.c",
+  "file": "D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_ctc.c",
+  "output": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release/CMakeFiles/my-gd32-project.elf.dir/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_ctc.c.obj"
+},
+{
+  "directory": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release",
+  "command": "C:\\Users\\holodovana\\AppData\\Local\\gd32\\toolchains\\arm-none-eabi-gcc\\15.2.1\\bin\\arm-none-eabi-gcc.exe -DGD32L233 -DGD32L23x -DNDEBUG -DUSE_STDPERIPH_DRIVER -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Include -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Include -ID:/GD32/IPK_TinyML/my-gd32-project/inc -mcpu=cortex-m23 -mthumb -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -std=gnu11 -O0 -g -o CMakeFiles\\my-gd32-project.elf.dir\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_crc.c.obj -c D:\\GD32\\IPK_TinyML\\my-gd32-project\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_crc.c",
+  "file": "D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_crc.c",
+  "output": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release/CMakeFiles/my-gd32-project.elf.dir/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_crc.c.obj"
+},
+{
+  "directory": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release",
+  "command": "C:\\Users\\holodovana\\AppData\\Local\\gd32\\toolchains\\arm-none-eabi-gcc\\15.2.1\\bin\\arm-none-eabi-gcc.exe -DGD32L233 -DGD32L23x -DNDEBUG -DUSE_STDPERIPH_DRIVER -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Include -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Include -ID:/GD32/IPK_TinyML/my-gd32-project/inc -mcpu=cortex-m23 -mthumb -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -std=gnu11 -O0 -g -o CMakeFiles\\my-gd32-project.elf.dir\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_cmp.c.obj -c D:\\GD32\\IPK_TinyML\\my-gd32-project\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_cmp.c",
+  "file": "D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_cmp.c",
+  "output": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release/CMakeFiles/my-gd32-project.elf.dir/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_cmp.c.obj"
+},
+{
+  "directory": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release",
+  "command": "C:\\Users\\holodovana\\AppData\\Local\\gd32\\toolchains\\arm-none-eabi-gcc\\15.2.1\\bin\\arm-none-eabi-gcc.exe -DGD32L233 -DGD32L23x -DNDEBUG -DUSE_STDPERIPH_DRIVER -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Include -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Include -ID:/GD32/IPK_TinyML/my-gd32-project/inc -mcpu=cortex-m23 -mthumb -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -std=gnu11 -O0 -g -o CMakeFiles\\my-gd32-project.elf.dir\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_cau_tdes.c.obj -c D:\\GD32\\IPK_TinyML\\my-gd32-project\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_cau_tdes.c",
+  "file": "D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_cau_tdes.c",
+  "output": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release/CMakeFiles/my-gd32-project.elf.dir/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_cau_tdes.c.obj"
+},
+{
+  "directory": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release",
+  "command": "C:\\Users\\holodovana\\AppData\\Local\\gd32\\toolchains\\arm-none-eabi-gcc\\15.2.1\\bin\\arm-none-eabi-gcc.exe -DGD32L233 -DGD32L23x -DNDEBUG -DUSE_STDPERIPH_DRIVER -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Include -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Include -ID:/GD32/IPK_TinyML/my-gd32-project/inc -mcpu=cortex-m23 -mthumb -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -std=gnu11 -O0 -g -o CMakeFiles\\my-gd32-project.elf.dir\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_cau_des.c.obj -c D:\\GD32\\IPK_TinyML\\my-gd32-project\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_cau_des.c",
+  "file": "D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_cau_des.c",
+  "output": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release/CMakeFiles/my-gd32-project.elf.dir/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_cau_des.c.obj"
+},
+{
+  "directory": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release",
+  "command": "C:\\Users\\holodovana\\AppData\\Local\\gd32\\toolchains\\arm-none-eabi-gcc\\15.2.1\\bin\\arm-none-eabi-gcc.exe -DGD32L233 -DGD32L23x -DNDEBUG -DUSE_STDPERIPH_DRIVER -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Include -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Include -ID:/GD32/IPK_TinyML/my-gd32-project/inc -mcpu=cortex-m23 -mthumb -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -std=gnu11 -O0 -g -o CMakeFiles\\my-gd32-project.elf.dir\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_cau_aes.c.obj -c D:\\GD32\\IPK_TinyML\\my-gd32-project\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_cau_aes.c",
+  "file": "D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_cau_aes.c",
+  "output": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release/CMakeFiles/my-gd32-project.elf.dir/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_cau_aes.c.obj"
+},
+{
+  "directory": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release",
+  "command": "C:\\Users\\holodovana\\AppData\\Local\\gd32\\toolchains\\arm-none-eabi-gcc\\15.2.1\\bin\\arm-none-eabi-gcc.exe -DGD32L233 -DGD32L23x -DNDEBUG -DUSE_STDPERIPH_DRIVER -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Include -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Include -ID:/GD32/IPK_TinyML/my-gd32-project/inc -mcpu=cortex-m23 -mthumb -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -std=gnu11 -O0 -g -o CMakeFiles\\my-gd32-project.elf.dir\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_cau.c.obj -c D:\\GD32\\IPK_TinyML\\my-gd32-project\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_cau.c",
+  "file": "D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_cau.c",
+  "output": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release/CMakeFiles/my-gd32-project.elf.dir/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_cau.c.obj"
+},
+{
+  "directory": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release",
+  "command": "C:\\Users\\holodovana\\AppData\\Local\\gd32\\toolchains\\arm-none-eabi-gcc\\15.2.1\\bin\\arm-none-eabi-gcc.exe -DGD32L233 -DGD32L23x -DNDEBUG -DUSE_STDPERIPH_DRIVER -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Include -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Include -ID:/GD32/IPK_TinyML/my-gd32-project/inc -mcpu=cortex-m23 -mthumb -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -std=gnu11 -O0 -g -o CMakeFiles\\my-gd32-project.elf.dir\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_can.c.obj -c D:\\GD32\\IPK_TinyML\\my-gd32-project\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_can.c",
+  "file": "D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_can.c",
+  "output": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release/CMakeFiles/my-gd32-project.elf.dir/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_can.c.obj"
+},
+{
+  "directory": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release",
+  "command": "C:\\Users\\holodovana\\AppData\\Local\\gd32\\toolchains\\arm-none-eabi-gcc\\15.2.1\\bin\\arm-none-eabi-gcc.exe -DGD32L233 -DGD32L23x -DNDEBUG -DUSE_STDPERIPH_DRIVER -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Include -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Include -ID:/GD32/IPK_TinyML/my-gd32-project/inc -mcpu=cortex-m23 -mthumb -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -std=gnu11 -O0 -g -o CMakeFiles\\my-gd32-project.elf.dir\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_adc.c.obj -c D:\\GD32\\IPK_TinyML\\my-gd32-project\\Firmware\\GD32L23x_standard_peripheral\\Source\\gd32l23x_adc.c",
+  "file": "D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_adc.c",
+  "output": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release/CMakeFiles/my-gd32-project.elf.dir/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_adc.c.obj"
+},
+{
+  "directory": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release",
+  "command": "C:\\Users\\holodovana\\AppData\\Local\\gd32\\toolchains\\arm-none-eabi-gcc\\15.2.1\\bin\\arm-none-eabi-gcc.exe -DGD32L233 -DGD32L23x -DNDEBUG -DUSE_STDPERIPH_DRIVER -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Include -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Include -ID:/GD32/IPK_TinyML/my-gd32-project/inc -mcpu=cortex-m23 -mthumb -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -std=gnu11 -O0 -g -o CMakeFiles\\my-gd32-project.elf.dir\\Firmware\\CMSIS\\GD\\GD32L23x\\Source\\system_gd32l23x.c.obj -c D:\\GD32\\IPK_TinyML\\my-gd32-project\\Firmware\\CMSIS\\GD\\GD32L23x\\Source\\system_gd32l23x.c",
+  "file": "D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c",
+  "output": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release/CMakeFiles/my-gd32-project.elf.dir/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c.obj"
+},
+{
+  "directory": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release",
+  "command": "C:\\Users\\holodovana\\AppData\\Local\\gd32\\toolchains\\arm-none-eabi-gcc\\15.2.1\\bin\\arm-none-eabi-gcc.exe -DGD32L233 -DGD32L23x -DNDEBUG -DUSE_STDPERIPH_DRIVER -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Include -ID:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Include -ID:/GD32/IPK_TinyML/my-gd32-project/inc -mcpu=cortex-m23 -mthumb -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -std=gnu11 -O0 -g -o CMakeFiles\\my-gd32-project.elf.dir\\Firmware\\CMSIS\\GD\\GD32L23x\\Source\\syscalls.c.obj -c D:\\GD32\\IPK_TinyML\\my-gd32-project\\Firmware\\CMSIS\\GD\\GD32L23x\\Source\\syscalls.c",
+  "file": "D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/syscalls.c",
+  "output": "D:/GD32/IPK_TinyML/my-gd32-project/build/Release/CMakeFiles/my-gd32-project.elf.dir/Firmware/CMSIS/GD/GD32L23x/Source/syscalls.c.obj"
+}
+]

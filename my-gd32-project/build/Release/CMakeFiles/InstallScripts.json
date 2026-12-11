@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/GD32/IPK_TinyML/my-gd32-project/build/Release/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

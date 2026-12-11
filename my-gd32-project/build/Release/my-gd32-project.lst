@@ -1,0 +1,1792 @@
+
+D:/GD32/IPK_TinyML/my-gd32-project/build/Release/my-gd32-project.elf:     file format elf32-littlearm
+D:/GD32/IPK_TinyML/my-gd32-project/build/Release/my-gd32-project.elf
+architecture: armv8-m.base, flags 0x00000112:
+EXEC_P, HAS_SYMS, D_PAGED
+start address 0x08000335
+
+Program Header:
+    LOAD off    0x00001000 vaddr 0x08000000 paddr 0x08000000 align 2**12
+         filesz 0x00000a70 memsz 0x00000a70 flags rwx
+    LOAD off    0x00002000 vaddr 0x20000000 paddr 0x08000a70 align 2**12
+         filesz 0x00000004 memsz 0x00000024 flags rw-
+    LOAD off    0x00000024 vaddr 0x20000024 paddr 0x08000a74 align 2**12
+         filesz 0x00000000 memsz 0x00000c04 flags rw-
+private flags = 0x5000200: [Version5 EABI] [soft-float ABI]
+
+Sections:
+Idx Name            Size      VMA       LMA       File off  Algn  Flags
+  0 .vectors        00000154  08000000  08000000  00001000  2**0  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  1 .text           00000904  08000154  08000154  00001154  2**2  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  2 .rodata         00000010  08000a58  08000a58  00001a58  2**2  CONTENTS, ALLOC, LOAD, READONLY, DATA
+  3 .ARM.attributes 0000002c  08000a68  08000a68  00002004  2**0  CONTENTS, READONLY
+  4 .init_array     00000004  08000a68  08000a68  00001a68  2**2  CONTENTS, ALLOC, LOAD, DATA
+  5 .fini_array     00000004  08000a6c  08000a6c  00001a6c  2**2  CONTENTS, ALLOC, LOAD, DATA
+  6 .data           00000004  20000000  08000a70  00002000  2**2  CONTENTS, ALLOC, LOAD, DATA
+  7 .bss            00000020  20000004  08000a74  00002004  2**2  ALLOC
+  8 .heap_stack     00000c04  20000024  08000a74  00002024  2**0  ALLOC
+  9 .debug_info     00002545  00000000  00000000  00002030  2**0  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 10 .debug_abbrev   00000a36  00000000  00000000  00004575  2**0  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 11 .debug_aranges  00000378  00000000  00000000  00004fab  2**0  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 12 .debug_rnglists 00000289  00000000  00000000  00005323  2**0  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 13 .debug_line     00002255  00000000  00000000  000055ac  2**0  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 14 .debug_str      00001955  00000000  00000000  00007801  2**0  CONTENTS, READONLY, DEBUGGING, OCTETS
+ 15 .comment        00000045  00000000  00000000  00009156  2**0  CONTENTS, READONLY
+ 16 .debug_frame    00000b84  00000000  00000000  0000919c  2**2  CONTENTS, READONLY, DEBUGGING, OCTETS
+SYMBOL TABLE:
+08000000 l    d  .vectors	00000000 .vectors
+08000154 l    d  .text	00000000 .text
+08000a58 l    d  .rodata	00000000 .rodata
+08000a68 l    d  .ARM.attributes	00000000 .ARM.attributes
+08000a68 l    d  .init_array	00000000 .init_array
+08000a6c l    d  .fini_array	00000000 .fini_array
+20000000 l    d  .data	00000000 .data
+20000004 l    d  .bss	00000000 .bss
+20000024 l    d  .heap_stack	00000000 .heap_stack
+00000000 l    d  .debug_info	00000000 .debug_info
+00000000 l    d  .debug_abbrev	00000000 .debug_abbrev
+00000000 l    d  .debug_aranges	00000000 .debug_aranges
+00000000 l    d  .debug_rnglists	00000000 .debug_rnglists
+00000000 l    d  .debug_line	00000000 .debug_line
+00000000 l    d  .debug_str	00000000 .debug_str
+00000000 l    d  .comment	00000000 .comment
+00000000 l    d  .debug_frame	00000000 .debug_frame
+00000000 l    df *ABS*	00000000 startup_gd32l233.S.obj
+08000344 l       .text	00000000 LoopCopyDataInit
+0800033c l       .text	00000000 CopyDataInit
+08000358 l       .text	00000000 LoopFillZerobss
+08000352 l       .text	00000000 FillZerobss
+0800036a l       .text	00000000 LoopForever
+08000384 l       .text	00000000 Infinite_Loop
+00000000 l    df *ABS*	00000000 crtstuff.c
+08000a40 l     O .text	00000000 __EH_FRAME_BEGIN__
+08000154 l     F .text	00000000 deregister_tm_clones
+08000178 l     F .text	00000000 register_tm_clones
+080001a4 l     F .text	00000000 __do_global_dtors_aux
+20000004 l     O .bss	00000000 completed.1
+08000a6c l     O .fini_array	00000000 __do_global_dtors_aux_fini_array_entry
+080001d4 l     F .text	00000000 frame_dummy
+20000008 l     O .bss	00000000 object.0
+08000a68 l     O .init_array	00000000 __frame_dummy_init_array_entry
+00000000 l    df *ABS*	00000000 systick.c
+20000020 l     O .bss	00000004 delay
+00000000 l    df *ABS*	00000000 main.c
+08000228 l     F .text	00000074 delay_ms
+0800029c l     F .text	0000003a led_init
+00000000 l    df *ABS*	00000000 gd32l23x_it.c
+00000000 l    df *ABS*	00000000 gd32l23x_rcu.c
+00000000 l    df *ABS*	00000000 gd32l23x_misc.c
+00000000 l    df *ABS*	00000000 gd32l23x_gpio.c
+00000000 l    df *ABS*	00000000 system_gd32l23x.c
+08000598 l     F .text	00000030 _soft_delay_
+08000750 l     F .text	0000000e system_clock_config
+0800075e l     F .text	00000084 system_clock_16m_irc16m
+00000000 l    df *ABS*	00000000 init.c
+00000000 l    df *ABS*	00000000 crti.o
+00000000 l    df *ABS*	00000000 crtn.o
+00000000 l    df *ABS*	00000000 
+08000a6c l       .init_array	00000000 __init_array_end
+08000a68 l       .ARM.attributes	00000000 __preinit_array_end
+08000a68 l       .init_array	00000000 __init_array_start
+08000a68 l       .ARM.attributes	00000000 __preinit_array_start
+08000384  w    F .text	00000002 RTC_Alarm_IRQHandler
+08000384  w    F .text	00000002 EXTI2_IRQHandler
+08000384  w    F .text	00000002 TIMER2_IRQHandler
+08000384  w    F .text	00000002 TIMER5_IRQHandler
+08000384  w    F .text	00000002 LVD_IRQHandler
+08000000 g       .vectors	00000154 __gVectors
+08000384  w    F .text	00000002 USART1_WKUP_IRQHandler
+08000404 g     F .text	000000b0 gpio_mode_set
+08000312 g     F .text	00000006 HardFault_Handler
+08000324 g     F .text	0000000e SysTick_Handler
+080001fc g     F .text	0000002c delay_decrement
+08000a70 g       *ABS*	00000000 _sidata
+0800031e g     F .text	00000006 PendSV_Handler
+0800030c g     F .text	00000006 NMI_Handler
+08000a68 g       .rodata	00000000 __exidx_end
+08000384  w    F .text	00000002 EXTI3_IRQHandler
+08000a58 g       .text	00000000 _etext
+20000004 g       .bss	00000000 _sbss
+00000800 g       *ABS*	00000000 __stack_size
+08000384  w    F .text	00000002 USART0_WKUP_IRQHandler
+20000004 g     O .data	00000000 .hidden __TMC_END__
+08000384  w    F .text	00000002 I2C0_EV_IRQHandler
+08000384  w    F .text	00000002 EXTI0_IRQHandler
+08000384  w    F .text	00000002 I2C2_EV_IRQHandler
+08000384  w    F .text	00000002 CAU_IRQHandler
+08000564 g     F .text	0000001a gpio_bit_set
+20000000 g     O .data	00000004 SystemCoreClock
+08000384  w    F .text	00000002 TIMER8_IRQHandler
+20000004 g       .bss	00000000 __bss_start__
+20000000 g       .data	00000000 _sdata
+08000384  w    F .text	00000002 SPI1_IRQHandler
+08000384  w    F .text	00000002 DMA_Channel1_IRQHandler
+08000384  w    F .text	00000002 CMP1_IRQHandler
+20000428 g       .heap_stack	00000000 _heap_end
+08000a68 g       .rodata	00000000 __exidx_start
+08000384  w    F .text	00000002 TIMER11_IRQHandler
+080009f4 g     F .text	0000004c __libc_init_array
+08000384  w    F .text	00000002 TIMER6_IRQHandler
+08000384  w    F .text	00000002 I2C0_ER_IRQHandler
+080004b4 g     F .text	000000b0 gpio_output_options_set
+08000a40 g     F .text	00000000 _init
+20000024 g       .bss	00000000 _ebss
+08000334  w    F .text	00000038 Reset_Handler
+08000384  w    F .text	00000002 LPUART_IRQHandler
+08000384  w    F .text	00000002 DMA_Channel4_IRQHandler
+08000384  w    F .text	00000002 USBD_LP_IRQHandler
+08000384  w    F .text	00000002 DMA_Channel5_IRQHandler
+08000384  w    F .text	00000002 DMAMUX_IRQHandler
+08000384  w    F .text	00000002 USART0_IRQHandler
+00000400 g       *ABS*	00000000 __heap_size
+08000384  w    F .text	00000002 TIMER1_IRQHandler
+08000384  w    F .text	00000002 I2C1_EV_IRQHandler
+08000154 g       .vectors	00000000 __Vectors_Size
+08000384  w    F .text	00000002 LPUART_WKUP_IRQHandler
+0800057e g     F .text	0000001a gpio_bit_reset
+08000384  w    F .text	00000002 UART4_IRQHandler
+20000024 g       .bss	00000000 __bss_end__
+08000384  w    F .text	00000002 EXTI10_15_IRQHandler
+20000c28 g       .heap_stack	00000000 _sp
+08000384 g       .text	00000002 Default_Handler
+08000386 g     F .text	0000004a rcu_periph_clock_enable
+08000384  w    F .text	00000002 ADC_IRQHandler
+08000384  w    F .text	00000002 I2C2_WKUP_IRQHandler
+08000384  w    F .text	00000002 USBD_HP_IRQHandler
+08000384  w    F .text	00000002 WWDGT_IRQHandler
+08000384  w    F .text	00000002 DMA_Channel3_IRQHandler
+08000384  w    F .text	00000002 TAMPER_STAMP_IRQHandler
+08000384  w    F .text	00000002 RTC_WKUP_IRQHandler
+08000384  w    F .text	00000002 DMA_Channel2_IRQHandler
+080002d6 g     F .text	00000036 main
+08000384  w    F .text	00000002 USBD_WKUP_IRQHandler
+08000318 g     F .text	00000006 SVC_Handler
+08000384  w    F .text	00000002 RCU_CTC_IRQHandler
+08000384  w    F .text	00000002 EXTI4_IRQHandler
+080005c8 g     F .text	00000188 SystemInit
+08000a4c g     F .text	00000000 _fini
+08000384  w    F .text	00000002 EXTI5_9_IRQHandler
+08000384  w    F .text	00000002 LPTIMER_IRQHandler
+08000384  w    F .text	00000002 DAC_IRQHandler
+08000154 g       .vectors	00000000 __Vectors_End
+08000384  w    F .text	00000002 EXTI1_IRQHandler
+20000004 g       .data	00000000 _edata
+08000384  w    F .text	00000002 DMA_Channel6_IRQHandler
+08000384  w    F .text	00000002 SPI0_IRQHandler
+20000024 g       .bss	00000000 _end
+080007e2 g     F .text	00000212 SystemCoreClockUpdate
+08000384  w    F .text	00000002 I2C1_WKUP_IRQHandler
+08000384  w    F .text	00000002 I2C2_ER_IRQHandler
+08000384  w    F .text	00000002 DMA_Channel0_IRQHandler
+08000384  w    F .text	00000002 USART1_IRQHandler
+08000384  w    F .text	00000002 UART3_IRQHandler
+08000384  w    F .text	00000002 I2C1_ER_IRQHandler
+08000384  w    F .text	00000002 FMC_IRQHandler
+08000384  w    F .text	00000002 SLCD_IRQHandler
+08000384  w    F .text	00000002 I2C0_WKUP_IRQHandler
+08000384  w    F .text	00000002 CMP0_IRQHandler
+080003d0 g     F .text	00000034 nvic_vector_table_set
+08000384  w    F .text	00000002 TRNG_IRQHandler
+
+
+
+Disassembly of section .text:
+
+08000154 <deregister_tm_clones>:
+deregister_tm_clones():
+ 8000154:	f240 0004 	movw	r0, #4
+ 8000158:	f240 0304 	movw	r3, #4
+ 800015c:	f2c2 0000 	movt	r0, #8192	@ 0x2000
+ 8000160:	f2c2 0300 	movt	r3, #8192	@ 0x2000
+ 8000164:	b510      	push	{r4, lr}
+ 8000166:	4283      	cmp	r3, r0
+ 8000168:	d005      	beq.n	8000176 <deregister_tm_clones+0x22>
+ 800016a:	f240 0300 	movw	r3, #0
+ 800016e:	f2c0 0300 	movt	r3, #0
+ 8000172:	b103      	cbz	r3, 8000176 <deregister_tm_clones+0x22>
+ 8000174:	4798      	blx	r3
+ 8000176:	bd10      	pop	{r4, pc}
+
+08000178 <register_tm_clones>:
+register_tm_clones():
+ 8000178:	f240 0004 	movw	r0, #4
+ 800017c:	f240 0304 	movw	r3, #4
+ 8000180:	f2c2 0000 	movt	r0, #8192	@ 0x2000
+ 8000184:	f2c2 0300 	movt	r3, #8192	@ 0x2000
+ 8000188:	1a1b      	subs	r3, r3, r0
+ 800018a:	109a      	asrs	r2, r3, #2
+ 800018c:	0fd9      	lsrs	r1, r3, #31
+ 800018e:	1889      	adds	r1, r1, r2
+ 8000190:	1049      	asrs	r1, r1, #1
+ 8000192:	b510      	push	{r4, lr}
+ 8000194:	b129      	cbz	r1, 80001a2 <register_tm_clones+0x2a>
+ 8000196:	f240 0300 	movw	r3, #0
+ 800019a:	f2c0 0300 	movt	r3, #0
+ 800019e:	b103      	cbz	r3, 80001a2 <register_tm_clones+0x2a>
+ 80001a0:	4798      	blx	r3
+ 80001a2:	bd10      	pop	{r4, pc}
+
+080001a4 <__do_global_dtors_aux>:
+__do_global_dtors_aux():
+ 80001a4:	b510      	push	{r4, lr}
+ 80001a6:	f240 0404 	movw	r4, #4
+ 80001aa:	f2c2 0400 	movt	r4, #8192	@ 0x2000
+ 80001ae:	7823      	ldrb	r3, [r4, #0]
+ 80001b0:	b973      	cbnz	r3, 80001d0 <__do_global_dtors_aux+0x2c>
+ 80001b2:	f7ff ffcf 	bl	8000154 <deregister_tm_clones>
+ 80001b6:	f240 0300 	movw	r3, #0
+ 80001ba:	f2c0 0300 	movt	r3, #0
+ 80001be:	b12b      	cbz	r3, 80001cc <__do_global_dtors_aux+0x28>
+ 80001c0:	f640 2040 	movw	r0, #2624	@ 0xa40
+ 80001c4:	f6c0 0000 	movt	r0, #2048	@ 0x800
+ 80001c8:	e000      	b.n	80001cc <__do_global_dtors_aux+0x28>
+ 80001ca:	bf00      	nop
+ 80001cc:	2301      	movs	r3, #1
+ 80001ce:	7023      	strb	r3, [r4, #0]
+ 80001d0:	bd10      	pop	{r4, pc}
+ 80001d2:	46c0      	nop			@ (mov r8, r8)
+
+080001d4 <frame_dummy>:
+frame_dummy():
+ 80001d4:	f240 0300 	movw	r3, #0
+ 80001d8:	f2c0 0300 	movt	r3, #0
+ 80001dc:	b510      	push	{r4, lr}
+ 80001de:	b14b      	cbz	r3, 80001f4 <frame_dummy+0x20>
+ 80001e0:	f240 0108 	movw	r1, #8
+ 80001e4:	f640 2040 	movw	r0, #2624	@ 0xa40
+ 80001e8:	f2c2 0100 	movt	r1, #8192	@ 0x2000
+ 80001ec:	f6c0 0000 	movt	r0, #2048	@ 0x800
+ 80001f0:	e000      	b.n	80001f4 <frame_dummy+0x20>
+ 80001f2:	bf00      	nop
+ 80001f4:	f7ff ffc0 	bl	8000178 <register_tm_clones>
+ 80001f8:	bd10      	pop	{r4, pc}
+ 80001fa:	46c0      	nop			@ (mov r8, r8)
+
+080001fc <delay_decrement>:
+delay_decrement():
+D:/GD32/IPK_TinyML/my-gd32-project/src/systick.c:79
+    \param[in]  none
+    \param[out] none
+    \retval     none
+*/
+void delay_decrement(void)
+{
+ 80001fc:	b580      	push	{r7, lr}
+ 80001fe:	af00      	add	r7, sp, #0
+D:/GD32/IPK_TinyML/my-gd32-project/src/systick.c:80
+    if(0U != delay) {
+ 8000200:	f240 0320 	movw	r3, #32
+ 8000204:	f2c2 0300 	movt	r3, #8192	@ 0x2000
+ 8000208:	681b      	ldr	r3, [r3, #0]
+ 800020a:	b153      	cbz	r3, 8000222 <delay_decrement+0x26>
+D:/GD32/IPK_TinyML/my-gd32-project/src/systick.c:81
+        delay--;
+ 800020c:	f240 0320 	movw	r3, #32
+ 8000210:	f2c2 0300 	movt	r3, #8192	@ 0x2000
+ 8000214:	681b      	ldr	r3, [r3, #0]
+ 8000216:	1e5a      	subs	r2, r3, #1
+ 8000218:	f240 0320 	movw	r3, #32
+ 800021c:	f2c2 0300 	movt	r3, #8192	@ 0x2000
+ 8000220:	601a      	str	r2, [r3, #0]
+D:/GD32/IPK_TinyML/my-gd32-project/src/systick.c:83
+    }
+}
+ 8000222:	46c0      	nop			@ (mov r8, r8)
+ 8000224:	46bd      	mov	sp, r7
+ 8000226:	bd80      	pop	{r7, pc}
+
+08000228 <delay_ms>:
+delay_ms():
+D:/GD32/IPK_TinyML/my-gd32-project/src/main.c:11
+#define LED_PORT GPIOA
+#define LED_PIN  GPIO_PIN_1
+
+// Задержка в миллисекундах
+static void delay_ms(uint32_t ms)
+{
+ 8000228:	b580      	push	{r7, lr}
+ 800022a:	b082      	sub	sp, #8
+ 800022c:	af00      	add	r7, sp, #0
+ 800022e:	6078      	str	r0, [r7, #4]
+D:/GD32/IPK_TinyML/my-gd32-project/src/main.c:13
+    SysTick->LOAD =
+        SystemCoreClock / 1000U - 1U;
+ 8000230:	f240 0300 	movw	r3, #0
+ 8000234:	f2c2 0300 	movt	r3, #8192	@ 0x2000
+ 8000238:	681b      	ldr	r3, [r3, #0]
+ 800023a:	f240 32e8 	movw	r2, #1000	@ 0x3e8
+ 800023e:	fbb3 f2f2 	udiv	r2, r3, r2
+D:/GD32/IPK_TinyML/my-gd32-project/src/main.c:12
+    SysTick->LOAD =
+ 8000242:	f24e 0310 	movw	r3, #57360	@ 0xe010
+ 8000246:	f2ce 0300 	movt	r3, #57344	@ 0xe000
+D:/GD32/IPK_TinyML/my-gd32-project/src/main.c:13
+        SystemCoreClock / 1000U - 1U;
+ 800024a:	3a01      	subs	r2, #1
+D:/GD32/IPK_TinyML/my-gd32-project/src/main.c:12
+    SysTick->LOAD =
+ 800024c:	605a      	str	r2, [r3, #4]
+D:/GD32/IPK_TinyML/my-gd32-project/src/main.c:15
+
+    SysTick->VAL = 0;
+ 800024e:	f24e 0310 	movw	r3, #57360	@ 0xe010
+ 8000252:	f2ce 0300 	movt	r3, #57344	@ 0xe000
+ 8000256:	2200      	movs	r2, #0
+ 8000258:	609a      	str	r2, [r3, #8]
+D:/GD32/IPK_TinyML/my-gd32-project/src/main.c:17
+
+    SysTick->CTRL =
+ 800025a:	f24e 0310 	movw	r3, #57360	@ 0xe010
+ 800025e:	f2ce 0300 	movt	r3, #57344	@ 0xe000
+ 8000262:	2205      	movs	r2, #5
+ 8000264:	601a      	str	r2, [r3, #0]
+D:/GD32/IPK_TinyML/my-gd32-project/src/main.c:21
+        SysTick_CTRL_CLKSOURCE_Msk |
+        SysTick_CTRL_ENABLE_Msk;
+
+    while (ms--)
+ 8000266:	e00a      	b.n	800027e <delay_ms+0x56>
+D:/GD32/IPK_TinyML/my-gd32-project/src/main.c:23
+    {
+        while (!(SysTick->CTRL &
+ 8000268:	46c0      	nop			@ (mov r8, r8)
+D:/GD32/IPK_TinyML/my-gd32-project/src/main.c:23 (discriminator 1)
+ 800026a:	f24e 0310 	movw	r3, #57360	@ 0xe010
+ 800026e:	f2ce 0300 	movt	r3, #57344	@ 0xe000
+ 8000272:	681a      	ldr	r2, [r3, #0]
+ 8000274:	2380      	movs	r3, #128	@ 0x80
+ 8000276:	025b      	lsls	r3, r3, #9
+ 8000278:	4013      	ands	r3, r2
+ 800027a:	2b00      	cmp	r3, #0
+ 800027c:	d0f5      	beq.n	800026a <delay_ms+0x42>
+D:/GD32/IPK_TinyML/my-gd32-project/src/main.c:21
+    while (ms--)
+ 800027e:	687b      	ldr	r3, [r7, #4]
+ 8000280:	1e5a      	subs	r2, r3, #1
+ 8000282:	607a      	str	r2, [r7, #4]
+ 8000284:	2b00      	cmp	r3, #0
+ 8000286:	d1ef      	bne.n	8000268 <delay_ms+0x40>
+D:/GD32/IPK_TinyML/my-gd32-project/src/main.c:29
+                 SysTick_CTRL_COUNTFLAG_Msk))
+        {
+        }
+    }
+
+    SysTick->CTRL = 0;
+ 8000288:	f24e 0310 	movw	r3, #57360	@ 0xe010
+ 800028c:	f2ce 0300 	movt	r3, #57344	@ 0xe000
+ 8000290:	2200      	movs	r2, #0
+ 8000292:	601a      	str	r2, [r3, #0]
+D:/GD32/IPK_TinyML/my-gd32-project/src/main.c:30
+}
+ 8000294:	46c0      	nop			@ (mov r8, r8)
+ 8000296:	46bd      	mov	sp, r7
+ 8000298:	b002      	add	sp, #8
+ 800029a:	bd80      	pop	{r7, pc}
+
+0800029c <led_init>:
+led_init():
+D:/GD32/IPK_TinyML/my-gd32-project/src/main.c:34
+
+// Инициализация светодиода
+static void led_init(void)
+{
+ 800029c:	b580      	push	{r7, lr}
+ 800029e:	af00      	add	r7, sp, #0
+D:/GD32/IPK_TinyML/my-gd32-project/src/main.c:35
+    rcu_periph_clock_enable(RCU_GPIOA);
+ 80002a0:	f240 5011 	movw	r0, #1297	@ 0x511
+ 80002a4:	f000 f86f 	bl	8000386 <rcu_periph_clock_enable>
+D:/GD32/IPK_TinyML/my-gd32-project/src/main.c:37
+
+    gpio_bit_reset(LED_PORT, LED_PIN);
+ 80002a8:	2390      	movs	r3, #144	@ 0x90
+ 80002aa:	05db      	lsls	r3, r3, #23
+ 80002ac:	2102      	movs	r1, #2
+ 80002ae:	0018      	movs	r0, r3
+ 80002b0:	f000 f965 	bl	800057e <gpio_bit_reset>
+D:/GD32/IPK_TinyML/my-gd32-project/src/main.c:39
+
+    gpio_mode_set(
+ 80002b4:	2390      	movs	r3, #144	@ 0x90
+ 80002b6:	05d8      	lsls	r0, r3, #23
+ 80002b8:	2302      	movs	r3, #2
+ 80002ba:	2200      	movs	r2, #0
+ 80002bc:	2101      	movs	r1, #1
+ 80002be:	f000 f8a1 	bl	8000404 <gpio_mode_set>
+D:/GD32/IPK_TinyML/my-gd32-project/src/main.c:46
+        GPIO_MODE_OUTPUT,
+        GPIO_PUPD_NONE,
+        LED_PIN
+    );
+
+    gpio_output_options_set(
+ 80002c2:	2390      	movs	r3, #144	@ 0x90
+ 80002c4:	05d8      	lsls	r0, r3, #23
+ 80002c6:	2302      	movs	r3, #2
+ 80002c8:	2200      	movs	r2, #0
+ 80002ca:	2100      	movs	r1, #0
+ 80002cc:	f000 f8f2 	bl	80004b4 <gpio_output_options_set>
+D:/GD32/IPK_TinyML/my-gd32-project/src/main.c:52
+        LED_PORT,
+        GPIO_OTYPE_PP,
+        GPIO_OSPEED_2MHZ,
+        LED_PIN
+    );
+}
+ 80002d0:	46c0      	nop			@ (mov r8, r8)
+ 80002d2:	46bd      	mov	sp, r7
+ 80002d4:	bd80      	pop	{r7, pc}
+
+080002d6 <main>:
+main():
+D:/GD32/IPK_TinyML/my-gd32-project/src/main.c:56
+
+// Основная программа
+int main(void)
+{
+ 80002d6:	b580      	push	{r7, lr}
+ 80002d8:	af00      	add	r7, sp, #0
+D:/GD32/IPK_TinyML/my-gd32-project/src/main.c:57
+    SystemCoreClockUpdate();
+ 80002da:	f000 fa82 	bl	80007e2 <SystemCoreClockUpdate>
+D:/GD32/IPK_TinyML/my-gd32-project/src/main.c:59
+
+    led_init();
+ 80002de:	f7ff ffdd 	bl	800029c <led_init>
+D:/GD32/IPK_TinyML/my-gd32-project/src/main.c:63
+
+    while (1)
+    {
+        gpio_bit_set(LED_PORT, LED_PIN);
+ 80002e2:	2390      	movs	r3, #144	@ 0x90
+ 80002e4:	05db      	lsls	r3, r3, #23
+ 80002e6:	2102      	movs	r1, #2
+ 80002e8:	0018      	movs	r0, r3
+ 80002ea:	f000 f93b 	bl	8000564 <gpio_bit_set>
+D:/GD32/IPK_TinyML/my-gd32-project/src/main.c:64
+        delay_ms(500);
+ 80002ee:	f240 10f4 	movw	r0, #500	@ 0x1f4
+ 80002f2:	f7ff ff99 	bl	8000228 <delay_ms>
+D:/GD32/IPK_TinyML/my-gd32-project/src/main.c:66
+
+        gpio_bit_reset(LED_PORT, LED_PIN);
+ 80002f6:	2390      	movs	r3, #144	@ 0x90
+ 80002f8:	05db      	lsls	r3, r3, #23
+ 80002fa:	2102      	movs	r1, #2
+ 80002fc:	0018      	movs	r0, r3
+ 80002fe:	f000 f93e 	bl	800057e <gpio_bit_reset>
+D:/GD32/IPK_TinyML/my-gd32-project/src/main.c:67 (discriminator 2)
+        delay_ms(500);
+ 8000302:	f240 10f4 	movw	r0, #500	@ 0x1f4
+ 8000306:	f7ff ff8f 	bl	8000228 <delay_ms>
+D:/GD32/IPK_TinyML/my-gd32-project/src/main.c:63
+        gpio_bit_set(LED_PORT, LED_PIN);
+ 800030a:	e7ea      	b.n	80002e2 <main+0xc>
+
+0800030c <NMI_Handler>:
+NMI_Handler():
+D:/GD32/IPK_TinyML/my-gd32-project/src/gd32l23x_it.c:48
+    \param[in]  none
+    \param[out] none
+    \retval     none
+*/
+void NMI_Handler(void)
+{
+ 800030c:	b580      	push	{r7, lr}
+ 800030e:	af00      	add	r7, sp, #0
+D:/GD32/IPK_TinyML/my-gd32-project/src/gd32l23x_it.c:56
+        SRAM_ECC_ERROR_HANDLE("SRAM parity check error\r\n");
+    }else{
+#endif /* GD32L235 */
+        /* if NMI exception occurs, go to infinite loop */
+        /* HXTAL clock monitor NMI error or NMI pin error */
+        while(1) {
+ 8000310:	e7fe      	b.n	8000310 <NMI_Handler+0x4>
+
+08000312 <HardFault_Handler>:
+HardFault_Handler():
+D:/GD32/IPK_TinyML/my-gd32-project/src/gd32l23x_it.c:70
+    \param[in]  none
+    \param[out] none
+    \retval     none
+*/
+void HardFault_Handler(void)
+{
+ 8000312:	b580      	push	{r7, lr}
+ 8000314:	af00      	add	r7, sp, #0
+D:/GD32/IPK_TinyML/my-gd32-project/src/gd32l23x_it.c:72
+    /* if Hard Fault exception occurs, go to infinite loop */
+    while(1) {
+ 8000316:	e7fe      	b.n	8000316 <HardFault_Handler+0x4>
+
+08000318 <SVC_Handler>:
+SVC_Handler():
+D:/GD32/IPK_TinyML/my-gd32-project/src/gd32l23x_it.c:83
+    \param[in]  none
+    \param[out] none
+    \retval     none
+*/
+void SVC_Handler(void)
+{
+ 8000318:	b580      	push	{r7, lr}
+ 800031a:	af00      	add	r7, sp, #0
+D:/GD32/IPK_TinyML/my-gd32-project/src/gd32l23x_it.c:85
+    /* if SVC exception occurs, go to infinite loop */
+    while(1) {
+ 800031c:	e7fe      	b.n	800031c <SVC_Handler+0x4>
+
+0800031e <PendSV_Handler>:
+PendSV_Handler():
+D:/GD32/IPK_TinyML/my-gd32-project/src/gd32l23x_it.c:96
+    \param[in]  none
+    \param[out] none
+    \retval     none
+*/
+void PendSV_Handler(void)
+{
+ 800031e:	b580      	push	{r7, lr}
+ 8000320:	af00      	add	r7, sp, #0
+D:/GD32/IPK_TinyML/my-gd32-project/src/gd32l23x_it.c:98
+    /* if PendSV exception occurs, go to infinite loop */
+    while(1) {
+ 8000322:	e7fe      	b.n	8000322 <PendSV_Handler+0x4>
+
+08000324 <SysTick_Handler>:
+SysTick_Handler():
+D:/GD32/IPK_TinyML/my-gd32-project/src/gd32l23x_it.c:109
+    \param[in]  none
+    \param[out] none
+    \retval     none
+*/
+void SysTick_Handler(void)
+{
+ 8000324:	b580      	push	{r7, lr}
+ 8000326:	af00      	add	r7, sp, #0
+D:/GD32/IPK_TinyML/my-gd32-project/src/gd32l23x_it.c:111
+    //not used
+    delay_decrement();
+ 8000328:	f7ff ff68 	bl	80001fc <delay_decrement>
+D:/GD32/IPK_TinyML/my-gd32-project/src/gd32l23x_it.c:112
+}
+ 800032c:	46c0      	nop			@ (mov r8, r8)
+ 800032e:	46bd      	mov	sp, r7
+ 8000330:	bd80      	pop	{r7, pc}
+	...
+
+08000334 <Reset_Handler>:
+Reset_Handler():
+ 8000334:	480d      	ldr	r0, [pc, #52]	@ (800036c <LoopForever+0x2>)
+ 8000336:	4685      	mov	sp, r0
+ 8000338:	2100      	movs	r1, #0
+ 800033a:	e003      	b.n	8000344 <LoopCopyDataInit>
+
+0800033c <CopyDataInit>:
+ 800033c:	4b0c      	ldr	r3, [pc, #48]	@ (8000370 <LoopForever+0x6>)
+ 800033e:	585b      	ldr	r3, [r3, r1]
+ 8000340:	5043      	str	r3, [r0, r1]
+ 8000342:	3104      	adds	r1, #4
+
+08000344 <LoopCopyDataInit>:
+ 8000344:	480b      	ldr	r0, [pc, #44]	@ (8000374 <LoopForever+0xa>)
+ 8000346:	4b0c      	ldr	r3, [pc, #48]	@ (8000378 <LoopForever+0xe>)
+ 8000348:	1842      	adds	r2, r0, r1
+ 800034a:	429a      	cmp	r2, r3
+ 800034c:	d3f6      	bcc.n	800033c <CopyDataInit>
+ 800034e:	4a0b      	ldr	r2, [pc, #44]	@ (800037c <LoopForever+0x12>)
+ 8000350:	e002      	b.n	8000358 <LoopFillZerobss>
+
+08000352 <FillZerobss>:
+ 8000352:	2300      	movs	r3, #0
+ 8000354:	6013      	str	r3, [r2, #0]
+ 8000356:	3204      	adds	r2, #4
+
+08000358 <LoopFillZerobss>:
+ 8000358:	4b09      	ldr	r3, [pc, #36]	@ (8000380 <LoopForever+0x16>)
+ 800035a:	429a      	cmp	r2, r3
+ 800035c:	d3f9      	bcc.n	8000352 <FillZerobss>
+ 800035e:	f000 f933 	bl	80005c8 <SystemInit>
+ 8000362:	f000 fb47 	bl	80009f4 <__libc_init_array>
+ 8000366:	f7ff ffb6 	bl	80002d6 <main>
+
+0800036a <LoopForever>:
+ 800036a:	e7fe      	b.n	800036a <LoopForever>
+LoopForever():
+ 800036c:	20000c28 	.word	0x20000c28
+ 8000370:	08000a70 	.word	0x08000a70
+ 8000374:	20000000 	.word	0x20000000
+ 8000378:	20000004 	.word	0x20000004
+ 800037c:	20000004 	.word	0x20000004
+ 8000380:	20000024 	.word	0x20000024
+
+08000384 <ADC_IRQHandler>:
+RTC_Alarm_IRQHandler():
+ 8000384:	e7fe      	b.n	8000384 <ADC_IRQHandler>
+
+08000386 <rcu_periph_clock_enable>:
+rcu_periph_clock_enable():
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_rcu.c:115
+      \arg        RCU_SLCD: SLCD clock
+    \param[out] none
+    \retval     none
+*/
+void rcu_periph_clock_enable(rcu_periph_enum periph)
+{
+ 8000386:	b580      	push	{r7, lr}
+ 8000388:	b082      	sub	sp, #8
+ 800038a:	af00      	add	r7, sp, #0
+ 800038c:	0002      	movs	r2, r0
+ 800038e:	1dbb      	adds	r3, r7, #6
+ 8000390:	801a      	strh	r2, [r3, #0]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_rcu.c:116
+    RCU_REG_VAL(periph) |= BIT(RCU_BIT_POS(periph));
+ 8000392:	1dbb      	adds	r3, r7, #6
+ 8000394:	881b      	ldrh	r3, [r3, #0]
+ 8000396:	099b      	lsrs	r3, r3, #6
+ 8000398:	b29b      	uxth	r3, r3
+ 800039a:	f241 0c00 	movw	ip, #4096	@ 0x1000
+ 800039e:	f2c4 0c02 	movt	ip, #16386	@ 0x4002
+ 80003a2:	4463      	add	r3, ip
+ 80003a4:	6819      	ldr	r1, [r3, #0]
+ 80003a6:	1dbb      	adds	r3, r7, #6
+ 80003a8:	881b      	ldrh	r3, [r3, #0]
+ 80003aa:	221f      	movs	r2, #31
+ 80003ac:	4013      	ands	r3, r2
+ 80003ae:	2201      	movs	r2, #1
+ 80003b0:	409a      	lsls	r2, r3
+ 80003b2:	1dbb      	adds	r3, r7, #6
+ 80003b4:	881b      	ldrh	r3, [r3, #0]
+ 80003b6:	099b      	lsrs	r3, r3, #6
+ 80003b8:	b29b      	uxth	r3, r3
+ 80003ba:	f241 0c00 	movw	ip, #4096	@ 0x1000
+ 80003be:	f2c4 0c02 	movt	ip, #16386	@ 0x4002
+ 80003c2:	4463      	add	r3, ip
+ 80003c4:	430a      	orrs	r2, r1
+ 80003c6:	601a      	str	r2, [r3, #0]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_rcu.c:117
+}
+ 80003c8:	46c0      	nop			@ (mov r8, r8)
+ 80003ca:	46bd      	mov	sp, r7
+ 80003cc:	b002      	add	sp, #8
+ 80003ce:	bd80      	pop	{r7, pc}
+
+080003d0 <nvic_vector_table_set>:
+nvic_vector_table_set():
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_misc.c:85
+    \param[in]  offset: Vector Table offset
+    \param[out] none
+    \retval     none
+*/
+void nvic_vector_table_set(uint32_t nvic_vict_tab, uint32_t offset)
+{
+ 80003d0:	b580      	push	{r7, lr}
+ 80003d2:	b082      	sub	sp, #8
+ 80003d4:	af00      	add	r7, sp, #0
+ 80003d6:	6078      	str	r0, [r7, #4]
+ 80003d8:	6039      	str	r1, [r7, #0]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_misc.c:86
+    SCB->VTOR = nvic_vict_tab | (offset & NVIC_VECTTAB_OFFSET_MASK);
+ 80003da:	683a      	ldr	r2, [r7, #0]
+ 80003dc:	f64f 7380 	movw	r3, #65408	@ 0xff80
+ 80003e0:	f6c1 73ff 	movt	r3, #8191	@ 0x1fff
+ 80003e4:	401a      	ands	r2, r3
+ 80003e6:	0011      	movs	r1, r2
+ 80003e8:	f64e 5300 	movw	r3, #60672	@ 0xed00
+ 80003ec:	f2ce 0300 	movt	r3, #57344	@ 0xe000
+ 80003f0:	687a      	ldr	r2, [r7, #4]
+ 80003f2:	430a      	orrs	r2, r1
+ 80003f4:	609a      	str	r2, [r3, #8]
+__DSB():
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Include/cmsis_gcc.h:882
+  \details Acts as a special kind of Data Memory Barrier.
+           It completes when all explicit memory accesses before this instruction complete.
+ */
+__STATIC_FORCEINLINE void __DSB(void)
+{
+  __ASM volatile ("dsb 0xF":::"memory");
+ 80003f6:	f3bf 8f4f 	dsb	sy
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Include/cmsis_gcc.h:883
+}
+ 80003fa:	46c0      	nop			@ (mov r8, r8)
+nvic_vector_table_set():
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_misc.c:88
+    __DSB();
+}
+ 80003fc:	46c0      	nop			@ (mov r8, r8)
+ 80003fe:	46bd      	mov	sp, r7
+ 8000400:	b002      	add	sp, #8
+ 8000402:	bd80      	pop	{r7, pc}
+
+08000404 <gpio_mode_set>:
+gpio_mode_set():
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_gpio.c:101
+      \arg        GPIO_PIN_x(x=0..15), GPIO_PIN_ALL
+    \param[out] none
+    \retval     none
+*/
+void gpio_mode_set(uint32_t gpio_periph, uint32_t mode, uint32_t pull_up_down, uint32_t pin)
+{
+ 8000404:	b580      	push	{r7, lr}
+ 8000406:	b088      	sub	sp, #32
+ 8000408:	af00      	add	r7, sp, #0
+ 800040a:	60f8      	str	r0, [r7, #12]
+ 800040c:	60b9      	str	r1, [r7, #8]
+ 800040e:	607a      	str	r2, [r7, #4]
+ 8000410:	603b      	str	r3, [r7, #0]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_gpio.c:105
+    uint16_t i;
+    uint32_t ctl, pupd;
+
+    ctl = GPIO_CTL(gpio_periph);
+ 8000412:	68fb      	ldr	r3, [r7, #12]
+ 8000414:	681b      	ldr	r3, [r3, #0]
+ 8000416:	61bb      	str	r3, [r7, #24]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_gpio.c:106
+    pupd = GPIO_PUD(gpio_periph);
+ 8000418:	68fb      	ldr	r3, [r7, #12]
+ 800041a:	330c      	adds	r3, #12
+ 800041c:	681b      	ldr	r3, [r3, #0]
+ 800041e:	617b      	str	r3, [r7, #20]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_gpio.c:108
+
+    for(i = 0U; i < 16U; i++) {
+ 8000420:	231e      	movs	r3, #30
+ 8000422:	18fb      	adds	r3, r7, r3
+ 8000424:	2200      	movs	r2, #0
+ 8000426:	801a      	strh	r2, [r3, #0]
+ 8000428:	e034      	b.n	8000494 <gpio_mode_set+0x90>
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_gpio.c:109
+        if((1U << i) & pin) {
+ 800042a:	211e      	movs	r1, #30
+ 800042c:	187b      	adds	r3, r7, r1
+ 800042e:	881b      	ldrh	r3, [r3, #0]
+ 8000430:	2201      	movs	r2, #1
+ 8000432:	409a      	lsls	r2, r3
+ 8000434:	0013      	movs	r3, r2
+ 8000436:	683a      	ldr	r2, [r7, #0]
+ 8000438:	4013      	ands	r3, r2
+ 800043a:	b32b      	cbz	r3, 8000488 <gpio_mode_set+0x84>
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_gpio.c:111
+            /* clear the specified pin mode bits */
+            ctl &= ~GPIO_MODE_MASK(i);
+ 800043c:	187b      	adds	r3, r7, r1
+ 800043e:	881b      	ldrh	r3, [r3, #0]
+ 8000440:	005b      	lsls	r3, r3, #1
+ 8000442:	2203      	movs	r2, #3
+ 8000444:	409a      	lsls	r2, r3
+ 8000446:	0013      	movs	r3, r2
+ 8000448:	43da      	mvns	r2, r3
+ 800044a:	69bb      	ldr	r3, [r7, #24]
+ 800044c:	4013      	ands	r3, r2
+ 800044e:	61bb      	str	r3, [r7, #24]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_gpio.c:113
+            /* set the specified pin mode bits */
+            ctl |= GPIO_MODE_SET(i, mode);
+ 8000450:	187b      	adds	r3, r7, r1
+ 8000452:	881b      	ldrh	r3, [r3, #0]
+ 8000454:	005b      	lsls	r3, r3, #1
+ 8000456:	68ba      	ldr	r2, [r7, #8]
+ 8000458:	409a      	lsls	r2, r3
+ 800045a:	0013      	movs	r3, r2
+ 800045c:	69ba      	ldr	r2, [r7, #24]
+ 800045e:	4313      	orrs	r3, r2
+ 8000460:	61bb      	str	r3, [r7, #24]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_gpio.c:116
+
+            /* clear the specified pin pupd bits */
+            pupd &= ~GPIO_PUPD_MASK(i);
+ 8000462:	187b      	adds	r3, r7, r1
+ 8000464:	881b      	ldrh	r3, [r3, #0]
+ 8000466:	005b      	lsls	r3, r3, #1
+ 8000468:	2203      	movs	r2, #3
+ 800046a:	409a      	lsls	r2, r3
+ 800046c:	0013      	movs	r3, r2
+ 800046e:	43da      	mvns	r2, r3
+ 8000470:	697b      	ldr	r3, [r7, #20]
+ 8000472:	4013      	ands	r3, r2
+ 8000474:	617b      	str	r3, [r7, #20]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_gpio.c:118
+            /* set the specified pin pupd bits */
+            pupd |= GPIO_PUPD_SET(i, pull_up_down);
+ 8000476:	187b      	adds	r3, r7, r1
+ 8000478:	881b      	ldrh	r3, [r3, #0]
+ 800047a:	005b      	lsls	r3, r3, #1
+ 800047c:	687a      	ldr	r2, [r7, #4]
+ 800047e:	409a      	lsls	r2, r3
+ 8000480:	0013      	movs	r3, r2
+ 8000482:	697a      	ldr	r2, [r7, #20]
+ 8000484:	4313      	orrs	r3, r2
+ 8000486:	617b      	str	r3, [r7, #20]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_gpio.c:108 (discriminator 2)
+    for(i = 0U; i < 16U; i++) {
+ 8000488:	211e      	movs	r1, #30
+ 800048a:	187b      	adds	r3, r7, r1
+ 800048c:	881a      	ldrh	r2, [r3, #0]
+ 800048e:	187b      	adds	r3, r7, r1
+ 8000490:	3201      	adds	r2, #1
+ 8000492:	801a      	strh	r2, [r3, #0]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_gpio.c:108 (discriminator 1)
+ 8000494:	231e      	movs	r3, #30
+ 8000496:	18fb      	adds	r3, r7, r3
+ 8000498:	881b      	ldrh	r3, [r3, #0]
+ 800049a:	2b0f      	cmp	r3, #15
+ 800049c:	d9c5      	bls.n	800042a <gpio_mode_set+0x26>
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_gpio.c:122
+        }
+    }
+
+    GPIO_CTL(gpio_periph) = ctl;
+ 800049e:	68fb      	ldr	r3, [r7, #12]
+ 80004a0:	69ba      	ldr	r2, [r7, #24]
+ 80004a2:	601a      	str	r2, [r3, #0]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_gpio.c:123
+    GPIO_PUD(gpio_periph) = pupd;
+ 80004a4:	68fb      	ldr	r3, [r7, #12]
+ 80004a6:	330c      	adds	r3, #12
+ 80004a8:	697a      	ldr	r2, [r7, #20]
+ 80004aa:	601a      	str	r2, [r3, #0]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_gpio.c:124
+}
+ 80004ac:	46c0      	nop			@ (mov r8, r8)
+ 80004ae:	46bd      	mov	sp, r7
+ 80004b0:	b008      	add	sp, #32
+ 80004b2:	bd80      	pop	{r7, pc}
+
+080004b4 <gpio_output_options_set>:
+gpio_output_options_set():
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_gpio.c:147
+      \arg        GPIO_PIN_x(x=0..15), GPIO_PIN_ALL
+    \param[out] none
+    \retval     none
+*/
+void gpio_output_options_set(uint32_t gpio_periph, uint8_t otype, uint32_t speed, uint32_t pin)
+{
+ 80004b4:	b580      	push	{r7, lr}
+ 80004b6:	b086      	sub	sp, #24
+ 80004b8:	af00      	add	r7, sp, #0
+ 80004ba:	60f8      	str	r0, [r7, #12]
+ 80004bc:	607a      	str	r2, [r7, #4]
+ 80004be:	603b      	str	r3, [r7, #0]
+ 80004c0:	200b      	movs	r0, #11
+ 80004c2:	183b      	adds	r3, r7, r0
+ 80004c4:	1c0a      	adds	r2, r1, #0
+ 80004c6:	701a      	strb	r2, [r3, #0]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_gpio.c:151
+    uint16_t i;
+    uint32_t ospeed;
+
+    if(GPIO_OTYPE_OD == otype) {
+ 80004c8:	183b      	adds	r3, r7, r0
+ 80004ca:	781b      	ldrb	r3, [r3, #0]
+ 80004cc:	2b01      	cmp	r3, #1
+ 80004ce:	d108      	bne.n	80004e2 <gpio_output_options_set+0x2e>
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_gpio.c:152
+        GPIO_OMODE(gpio_periph) |= (uint32_t)pin;
+ 80004d0:	68fb      	ldr	r3, [r7, #12]
+ 80004d2:	3304      	adds	r3, #4
+ 80004d4:	6819      	ldr	r1, [r3, #0]
+ 80004d6:	68fb      	ldr	r3, [r7, #12]
+ 80004d8:	3304      	adds	r3, #4
+ 80004da:	683a      	ldr	r2, [r7, #0]
+ 80004dc:	430a      	orrs	r2, r1
+ 80004de:	601a      	str	r2, [r3, #0]
+ 80004e0:	e008      	b.n	80004f4 <gpio_output_options_set+0x40>
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_gpio.c:154
+    } else {
+        GPIO_OMODE(gpio_periph) &= (uint32_t)(~pin);
+ 80004e2:	68fb      	ldr	r3, [r7, #12]
+ 80004e4:	3304      	adds	r3, #4
+ 80004e6:	681a      	ldr	r2, [r3, #0]
+ 80004e8:	683b      	ldr	r3, [r7, #0]
+ 80004ea:	43d9      	mvns	r1, r3
+ 80004ec:	68fb      	ldr	r3, [r7, #12]
+ 80004ee:	3304      	adds	r3, #4
+ 80004f0:	400a      	ands	r2, r1
+ 80004f2:	601a      	str	r2, [r3, #0]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_gpio.c:158
+    }
+
+    /* get the specified pin output speed bits value */
+    ospeed = GPIO_OSPD(gpio_periph);
+ 80004f4:	68fb      	ldr	r3, [r7, #12]
+ 80004f6:	3308      	adds	r3, #8
+ 80004f8:	681b      	ldr	r3, [r3, #0]
+ 80004fa:	613b      	str	r3, [r7, #16]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_gpio.c:160
+
+    for(i = 0U; i < 16U; i++) {
+ 80004fc:	2316      	movs	r3, #22
+ 80004fe:	18fb      	adds	r3, r7, r3
+ 8000500:	2200      	movs	r2, #0
+ 8000502:	801a      	strh	r2, [r3, #0]
+ 8000504:	e021      	b.n	800054a <gpio_output_options_set+0x96>
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_gpio.c:161
+        if((1U << i) & pin) {
+ 8000506:	2116      	movs	r1, #22
+ 8000508:	187b      	adds	r3, r7, r1
+ 800050a:	881b      	ldrh	r3, [r3, #0]
+ 800050c:	2201      	movs	r2, #1
+ 800050e:	409a      	lsls	r2, r3
+ 8000510:	0013      	movs	r3, r2
+ 8000512:	683a      	ldr	r2, [r7, #0]
+ 8000514:	4013      	ands	r3, r2
+ 8000516:	b193      	cbz	r3, 800053e <gpio_output_options_set+0x8a>
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_gpio.c:163
+            /* clear the specified pin output speed bits */
+            ospeed &= ~GPIO_OSPEED_MASK(i);
+ 8000518:	187b      	adds	r3, r7, r1
+ 800051a:	881b      	ldrh	r3, [r3, #0]
+ 800051c:	005b      	lsls	r3, r3, #1
+ 800051e:	2203      	movs	r2, #3
+ 8000520:	409a      	lsls	r2, r3
+ 8000522:	0013      	movs	r3, r2
+ 8000524:	43da      	mvns	r2, r3
+ 8000526:	693b      	ldr	r3, [r7, #16]
+ 8000528:	4013      	ands	r3, r2
+ 800052a:	613b      	str	r3, [r7, #16]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_gpio.c:165
+            /* set the specified pin output speed bits */
+            ospeed |= GPIO_OSPEED_SET(i, speed);
+ 800052c:	187b      	adds	r3, r7, r1
+ 800052e:	881b      	ldrh	r3, [r3, #0]
+ 8000530:	005b      	lsls	r3, r3, #1
+ 8000532:	687a      	ldr	r2, [r7, #4]
+ 8000534:	409a      	lsls	r2, r3
+ 8000536:	0013      	movs	r3, r2
+ 8000538:	693a      	ldr	r2, [r7, #16]
+ 800053a:	4313      	orrs	r3, r2
+ 800053c:	613b      	str	r3, [r7, #16]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_gpio.c:160 (discriminator 2)
+    for(i = 0U; i < 16U; i++) {
+ 800053e:	2116      	movs	r1, #22
+ 8000540:	187b      	adds	r3, r7, r1
+ 8000542:	881a      	ldrh	r2, [r3, #0]
+ 8000544:	187b      	adds	r3, r7, r1
+ 8000546:	3201      	adds	r2, #1
+ 8000548:	801a      	strh	r2, [r3, #0]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_gpio.c:160 (discriminator 1)
+ 800054a:	2316      	movs	r3, #22
+ 800054c:	18fb      	adds	r3, r7, r3
+ 800054e:	881b      	ldrh	r3, [r3, #0]
+ 8000550:	2b0f      	cmp	r3, #15
+ 8000552:	d9d8      	bls.n	8000506 <gpio_output_options_set+0x52>
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_gpio.c:168
+        }
+    }
+    GPIO_OSPD(gpio_periph) = ospeed;
+ 8000554:	68fb      	ldr	r3, [r7, #12]
+ 8000556:	3308      	adds	r3, #8
+ 8000558:	693a      	ldr	r2, [r7, #16]
+ 800055a:	601a      	str	r2, [r3, #0]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_gpio.c:169
+}
+ 800055c:	46c0      	nop			@ (mov r8, r8)
+ 800055e:	46bd      	mov	sp, r7
+ 8000560:	b006      	add	sp, #24
+ 8000562:	bd80      	pop	{r7, pc}
+
+08000564 <gpio_bit_set>:
+gpio_bit_set():
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_gpio.c:183
+      \arg        GPIO_PIN_x(x=0..15), GPIO_PIN_ALL
+    \param[out] none
+    \retval     none
+*/
+void gpio_bit_set(uint32_t gpio_periph, uint32_t pin)
+{
+ 8000564:	b580      	push	{r7, lr}
+ 8000566:	b082      	sub	sp, #8
+ 8000568:	af00      	add	r7, sp, #0
+ 800056a:	6078      	str	r0, [r7, #4]
+ 800056c:	6039      	str	r1, [r7, #0]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_gpio.c:184
+    GPIO_BOP(gpio_periph) = (uint32_t)pin;
+ 800056e:	687b      	ldr	r3, [r7, #4]
+ 8000570:	3318      	adds	r3, #24
+ 8000572:	683a      	ldr	r2, [r7, #0]
+ 8000574:	601a      	str	r2, [r3, #0]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_gpio.c:185
+}
+ 8000576:	46c0      	nop			@ (mov r8, r8)
+ 8000578:	46bd      	mov	sp, r7
+ 800057a:	b002      	add	sp, #8
+ 800057c:	bd80      	pop	{r7, pc}
+
+0800057e <gpio_bit_reset>:
+gpio_bit_reset():
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_gpio.c:199
+      \arg        GPIO_PIN_x(x=0..15), GPIO_PIN_ALL
+    \param[out] none
+    \retval     none
+*/
+void gpio_bit_reset(uint32_t gpio_periph, uint32_t pin)
+{
+ 800057e:	b580      	push	{r7, lr}
+ 8000580:	b082      	sub	sp, #8
+ 8000582:	af00      	add	r7, sp, #0
+ 8000584:	6078      	str	r0, [r7, #4]
+ 8000586:	6039      	str	r1, [r7, #0]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_gpio.c:200
+    GPIO_BC(gpio_periph) = (uint32_t)pin;
+ 8000588:	687b      	ldr	r3, [r7, #4]
+ 800058a:	3328      	adds	r3, #40	@ 0x28
+ 800058c:	683a      	ldr	r2, [r7, #0]
+ 800058e:	601a      	str	r2, [r3, #0]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_gpio.c:201
+}
+ 8000590:	46c0      	nop			@ (mov r8, r8)
+ 8000592:	46bd      	mov	sp, r7
+ 8000594:	b002      	add	sp, #8
+ 8000596:	bd80      	pop	{r7, pc}
+
+08000598 <_soft_delay_>:
+_soft_delay_():
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:106
+static void system_clock_config(void);
+static void _soft_delay_(uint32_t time);
+/* software delay to prevent the impact of Vcore fluctuations.
+   It is strongly recommended to include it to avoid issues caused by self-removal. */
+static void _soft_delay_(uint32_t time)
+{
+ 8000598:	b580      	push	{r7, lr}
+ 800059a:	b084      	sub	sp, #16
+ 800059c:	af00      	add	r7, sp, #0
+ 800059e:	6078      	str	r0, [r7, #4]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:108
+    __IO uint32_t i;
+    for(i=0U; i<time*10U; i++){
+ 80005a0:	2300      	movs	r3, #0
+ 80005a2:	60fb      	str	r3, [r7, #12]
+ 80005a4:	e002      	b.n	80005ac <_soft_delay_+0x14>
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:108 (discriminator 3)
+ 80005a6:	68fb      	ldr	r3, [r7, #12]
+ 80005a8:	3301      	adds	r3, #1
+ 80005aa:	60fb      	str	r3, [r7, #12]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:108 (discriminator 1)
+ 80005ac:	687a      	ldr	r2, [r7, #4]
+ 80005ae:	0013      	movs	r3, r2
+ 80005b0:	009b      	lsls	r3, r3, #2
+ 80005b2:	189b      	adds	r3, r3, r2
+ 80005b4:	005b      	lsls	r3, r3, #1
+ 80005b6:	001a      	movs	r2, r3
+ 80005b8:	68fb      	ldr	r3, [r7, #12]
+ 80005ba:	429a      	cmp	r2, r3
+ 80005bc:	d8f3      	bhi.n	80005a6 <_soft_delay_+0xe>
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:110
+    }
+}
+ 80005be:	46c0      	nop			@ (mov r8, r8)
+ 80005c0:	46c0      	nop			@ (mov r8, r8)
+ 80005c2:	46bd      	mov	sp, r7
+ 80005c4:	b004      	add	sp, #16
+ 80005c6:	bd80      	pop	{r7, pc}
+
+080005c8 <SystemInit>:
+SystemInit():
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:119
+    \param[in]  none
+    \param[out] none
+    \retval     none
+*/
+void SystemInit(void)
+{
+ 80005c8:	b580      	push	{r7, lr}
+ 80005ca:	b082      	sub	sp, #8
+ 80005cc:	af00      	add	r7, sp, #0
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:121
+    /* enable IRC16M */
+    RCU_CTL |= RCU_CTL_IRC16MEN;
+ 80005ce:	f241 0300 	movw	r3, #4096	@ 0x1000
+ 80005d2:	f2c4 0302 	movt	r3, #16386	@ 0x4002
+ 80005d6:	681a      	ldr	r2, [r3, #0]
+ 80005d8:	f241 0300 	movw	r3, #4096	@ 0x1000
+ 80005dc:	f2c4 0302 	movt	r3, #16386	@ 0x4002
+ 80005e0:	2101      	movs	r1, #1
+ 80005e2:	430a      	orrs	r2, r1
+ 80005e4:	601a      	str	r2, [r3, #0]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:122
+    while(0U == (RCU_CTL & RCU_CTL_IRC16MSTB)) {
+ 80005e6:	46c0      	nop			@ (mov r8, r8)
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:122 (discriminator 1)
+ 80005e8:	f241 0300 	movw	r3, #4096	@ 0x1000
+ 80005ec:	f2c4 0302 	movt	r3, #16386	@ 0x4002
+ 80005f0:	681b      	ldr	r3, [r3, #0]
+ 80005f2:	2202      	movs	r2, #2
+ 80005f4:	4013      	ands	r3, r2
+ 80005f6:	2b00      	cmp	r3, #0
+ 80005f8:	d0f6      	beq.n	80005e8 <SystemInit+0x20>
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:124
+    }
+    if(((RCU_CFG0 & RCU_CFG0_SCSS) == RCU_SCSS_PLL)){
+ 80005fa:	f241 0304 	movw	r3, #4100	@ 0x1004
+ 80005fe:	f2c4 0302 	movt	r3, #16386	@ 0x4002
+ 8000602:	681b      	ldr	r3, [r3, #0]
+ 8000604:	220c      	movs	r2, #12
+ 8000606:	4013      	ands	r3, r2
+ 8000608:	2b08      	cmp	r3, #8
+ 800060a:	d142      	bne.n	8000692 <SystemInit+0xca>
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:125 (discriminator 1)
+        RCU_MODIFY_DE_2(0x50U);
+ 800060c:	2300      	movs	r3, #0
+ 800060e:	607b      	str	r3, [r7, #4]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:125
+ 8000610:	e002      	b.n	8000618 <SystemInit+0x50>
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:125 (discriminator 4)
+ 8000612:	687b      	ldr	r3, [r7, #4]
+ 8000614:	3301      	adds	r3, #1
+ 8000616:	607b      	str	r3, [r7, #4]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:125 (discriminator 2)
+ 8000618:	687b      	ldr	r3, [r7, #4]
+ 800061a:	2b4f      	cmp	r3, #79	@ 0x4f
+ 800061c:	d9f9      	bls.n	8000612 <SystemInit+0x4a>
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:125 (discriminator 5)
+ 800061e:	f241 0304 	movw	r3, #4100	@ 0x1004
+ 8000622:	f2c4 0302 	movt	r3, #16386	@ 0x4002
+ 8000626:	681b      	ldr	r3, [r3, #0]
+ 8000628:	603b      	str	r3, [r7, #0]
+ 800062a:	683b      	ldr	r3, [r7, #0]
+ 800062c:	22f0      	movs	r2, #240	@ 0xf0
+ 800062e:	4393      	bics	r3, r2
+ 8000630:	603b      	str	r3, [r7, #0]
+ 8000632:	683b      	ldr	r3, [r7, #0]
+ 8000634:	2280      	movs	r2, #128	@ 0x80
+ 8000636:	4313      	orrs	r3, r2
+ 8000638:	603b      	str	r3, [r7, #0]
+ 800063a:	f241 0304 	movw	r3, #4100	@ 0x1004
+ 800063e:	f2c4 0302 	movt	r3, #16386	@ 0x4002
+ 8000642:	683a      	ldr	r2, [r7, #0]
+ 8000644:	601a      	str	r2, [r3, #0]
+ 8000646:	2300      	movs	r3, #0
+ 8000648:	607b      	str	r3, [r7, #4]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:125
+ 800064a:	e002      	b.n	8000652 <SystemInit+0x8a>
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:125 (discriminator 8)
+ 800064c:	687b      	ldr	r3, [r7, #4]
+ 800064e:	3301      	adds	r3, #1
+ 8000650:	607b      	str	r3, [r7, #4]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:125 (discriminator 6)
+ 8000652:	687b      	ldr	r3, [r7, #4]
+ 8000654:	2b4f      	cmp	r3, #79	@ 0x4f
+ 8000656:	d9f9      	bls.n	800064c <SystemInit+0x84>
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:125 (discriminator 9)
+ 8000658:	f241 0304 	movw	r3, #4100	@ 0x1004
+ 800065c:	f2c4 0302 	movt	r3, #16386	@ 0x4002
+ 8000660:	681b      	ldr	r3, [r3, #0]
+ 8000662:	603b      	str	r3, [r7, #0]
+ 8000664:	683b      	ldr	r3, [r7, #0]
+ 8000666:	22f0      	movs	r2, #240	@ 0xf0
+ 8000668:	4393      	bics	r3, r2
+ 800066a:	603b      	str	r3, [r7, #0]
+ 800066c:	683b      	ldr	r3, [r7, #0]
+ 800066e:	2290      	movs	r2, #144	@ 0x90
+ 8000670:	4313      	orrs	r3, r2
+ 8000672:	603b      	str	r3, [r7, #0]
+ 8000674:	f241 0304 	movw	r3, #4100	@ 0x1004
+ 8000678:	f2c4 0302 	movt	r3, #16386	@ 0x4002
+ 800067c:	683a      	ldr	r2, [r7, #0]
+ 800067e:	601a      	str	r2, [r3, #0]
+ 8000680:	2300      	movs	r3, #0
+ 8000682:	607b      	str	r3, [r7, #4]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:125
+ 8000684:	e002      	b.n	800068c <SystemInit+0xc4>
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:125 (discriminator 12)
+ 8000686:	687b      	ldr	r3, [r7, #4]
+ 8000688:	3301      	adds	r3, #1
+ 800068a:	607b      	str	r3, [r7, #4]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:125 (discriminator 10)
+ 800068c:	687b      	ldr	r3, [r7, #4]
+ 800068e:	2b4f      	cmp	r3, #79	@ 0x4f
+ 8000690:	d9f9      	bls.n	8000686 <SystemInit+0xbe>
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:128
+    }
+    
+    RCU_CFG0 &= ~RCU_CFG0_SCS;
+ 8000692:	f241 0304 	movw	r3, #4100	@ 0x1004
+ 8000696:	f2c4 0302 	movt	r3, #16386	@ 0x4002
+ 800069a:	681a      	ldr	r2, [r3, #0]
+ 800069c:	f241 0304 	movw	r3, #4100	@ 0x1004
+ 80006a0:	f2c4 0302 	movt	r3, #16386	@ 0x4002
+ 80006a4:	2103      	movs	r1, #3
+ 80006a6:	438a      	bics	r2, r1
+ 80006a8:	601a      	str	r2, [r3, #0]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:129
+    _soft_delay_(10U);
+ 80006aa:	200a      	movs	r0, #10
+ 80006ac:	f7ff ff74 	bl	8000598 <_soft_delay_>
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:133
+#ifdef  GD32L235
+    RCU_CFG1 &= ~RCU_CFG1_SCS_2;
+#endif
+    RCU_CTL &= ~(RCU_CTL_HXTALEN | RCU_CTL_CKMEN | RCU_CTL_PLLEN | RCU_CTL_HXTALBPS);
+ 80006b0:	f241 0300 	movw	r3, #4096	@ 0x1000
+ 80006b4:	f2c4 0302 	movt	r3, #16386	@ 0x4002
+ 80006b8:	6819      	ldr	r1, [r3, #0]
+ 80006ba:	f241 0300 	movw	r3, #4096	@ 0x1000
+ 80006be:	f2c4 0302 	movt	r3, #16386	@ 0x4002
+ 80006c2:	f64f 72ff 	movw	r2, #65535	@ 0xffff
+ 80006c6:	f6cf 62f2 	movt	r2, #65266	@ 0xfef2
+ 80006ca:	400a      	ands	r2, r1
+ 80006cc:	601a      	str	r2, [r3, #0]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:135
+    /* reset RCU */
+    RCU_CFG0 &= ~(RCU_CFG0_SCS | RCU_CFG0_AHBPSC | RCU_CFG0_APB1PSC | RCU_CFG0_APB2PSC | \
+ 80006ce:	f241 0304 	movw	r3, #4100	@ 0x1004
+ 80006d2:	f2c4 0302 	movt	r3, #16386	@ 0x4002
+ 80006d6:	6819      	ldr	r1, [r3, #0]
+ 80006d8:	f241 0304 	movw	r3, #4100	@ 0x1004
+ 80006dc:	f2c4 0302 	movt	r3, #16386	@ 0x4002
+ 80006e0:	220c      	movs	r2, #12
+ 80006e2:	f6c8 02ff 	movt	r2, #35071	@ 0x88ff
+ 80006e6:	400a      	ands	r2, r1
+ 80006e8:	601a      	str	r2, [r3, #0]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:137
+                  RCU_CFG0_ADCPSC | RCU_CFG0_CKOUTSEL | RCU_CFG0_CKOUTDIV);
+    RCU_CFG0 &= ~(RCU_CFG0_PLLSEL | RCU_CFG0_PLLMF | RCU_CFG0_PLLMF_6 | RCU_CFG0_PLLDV);
+ 80006ea:	f241 0304 	movw	r3, #4100	@ 0x1004
+ 80006ee:	f2c4 0302 	movt	r3, #16386	@ 0x4002
+ 80006f2:	6819      	ldr	r1, [r3, #0]
+ 80006f4:	f241 0304 	movw	r3, #4100	@ 0x1004
+ 80006f8:	f2c4 0302 	movt	r3, #16386	@ 0x4002
+ 80006fc:	f64f 72ff 	movw	r2, #65535	@ 0xffff
+ 8000700:	f2c7 7200 	movt	r2, #30464	@ 0x7700
+ 8000704:	400a      	ands	r2, r1
+ 8000706:	601a      	str	r2, [r3, #0]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:139
+
+    RCU_CFG1 &= ~(RCU_CFG1_PREDV);
+ 8000708:	f241 032c 	movw	r3, #4140	@ 0x102c
+ 800070c:	f2c4 0302 	movt	r3, #16386	@ 0x4002
+ 8000710:	681a      	ldr	r2, [r3, #0]
+ 8000712:	f241 032c 	movw	r3, #4140	@ 0x102c
+ 8000716:	f2c4 0302 	movt	r3, #16386	@ 0x4002
+ 800071a:	210f      	movs	r1, #15
+ 800071c:	438a      	bics	r2, r1
+ 800071e:	601a      	str	r2, [r3, #0]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:143
+#ifdef  GD32L235
+    RCU_CFG1 &= ~RCU_CFG1_SCS_2;
+#endif
+    RCU_CFG2 = 0x00000000U;
+ 8000720:	f241 0330 	movw	r3, #4144	@ 0x1030
+ 8000724:	f2c4 0302 	movt	r3, #16386	@ 0x4002
+ 8000728:	2200      	movs	r2, #0
+ 800072a:	601a      	str	r2, [r3, #0]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:144
+    RCU_INT = 0x00000000U;
+ 800072c:	f241 0308 	movw	r3, #4104	@ 0x1008
+ 8000730:	f2c4 0302 	movt	r3, #16386	@ 0x4002
+ 8000734:	2200      	movs	r2, #0
+ 8000736:	601a      	str	r2, [r3, #0]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:147
+
+    /* configure system clock */
+    system_clock_config();
+ 8000738:	f000 f80a 	bl	8000750 <system_clock_config>
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:152
+
+#ifdef VECT_TAB_SRAM
+    nvic_vector_table_set(NVIC_VECTTAB_RAM, VECT_TAB_OFFSET);
+#else
+    nvic_vector_table_set(NVIC_VECTTAB_FLASH, VECT_TAB_OFFSET);
+ 800073c:	2380      	movs	r3, #128	@ 0x80
+ 800073e:	051b      	lsls	r3, r3, #20
+ 8000740:	2100      	movs	r1, #0
+ 8000742:	0018      	movs	r0, r3
+ 8000744:	f7ff fe44 	bl	80003d0 <nvic_vector_table_set>
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:154
+#endif
+}
+ 8000748:	46c0      	nop			@ (mov r8, r8)
+ 800074a:	46bd      	mov	sp, r7
+ 800074c:	b002      	add	sp, #8
+ 800074e:	bd80      	pop	{r7, pc}
+
+08000750 <system_clock_config>:
+system_clock_config():
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:163
+    \param[in]  none
+    \param[out] none
+    \retval     none
+*/
+static void system_clock_config(void)
+{
+ 8000750:	b580      	push	{r7, lr}
+ 8000752:	af00      	add	r7, sp, #0
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:171
+#elif defined (__SYSTEM_CLOCK_64M_PLL_HXTAL)
+    system_clock_64m_hxtal();
+#elif defined (__SYSTEM_CLOCK_64M_PLL_IRC16M)
+    system_clock_64m_irc16m();
+#else
+    system_clock_16m_irc16m();
+ 8000754:	f000 f803 	bl	800075e <system_clock_16m_irc16m>
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:173
+#endif /* __SYSTEM_CLOCK_16M_HXTAL */
+}
+ 8000758:	46c0      	nop			@ (mov r8, r8)
+ 800075a:	46bd      	mov	sp, r7
+ 800075c:	bd80      	pop	{r7, pc}
+
+0800075e <system_clock_16m_irc16m>:
+system_clock_16m_irc16m():
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:362
+    \param[in]  none
+    \param[out] none
+    \retval     none
+*/
+static void system_clock_16m_irc16m(void)
+{
+ 800075e:	b580      	push	{r7, lr}
+ 8000760:	b082      	sub	sp, #8
+ 8000762:	af00      	add	r7, sp, #0
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:365
+    __IO uint32_t reg_temp;
+    /* AHB = SYSCLK */
+    RCU_CFG0 |= RCU_AHB_CKSYS_DIV1;
+ 8000764:	f241 0204 	movw	r2, #4100	@ 0x1004
+ 8000768:	f2c4 0202 	movt	r2, #16386	@ 0x4002
+ 800076c:	f241 0304 	movw	r3, #4100	@ 0x1004
+ 8000770:	f2c4 0302 	movt	r3, #16386	@ 0x4002
+ 8000774:	6812      	ldr	r2, [r2, #0]
+ 8000776:	601a      	str	r2, [r3, #0]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:367
+    /* APB2 = AHB */
+    RCU_CFG0 |= RCU_APB2_CKAHB_DIV1;
+ 8000778:	f241 0204 	movw	r2, #4100	@ 0x1004
+ 800077c:	f2c4 0202 	movt	r2, #16386	@ 0x4002
+ 8000780:	f241 0304 	movw	r3, #4100	@ 0x1004
+ 8000784:	f2c4 0302 	movt	r3, #16386	@ 0x4002
+ 8000788:	6812      	ldr	r2, [r2, #0]
+ 800078a:	601a      	str	r2, [r3, #0]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:369
+    /* APB1 = AHB */
+    RCU_CFG0 |= RCU_APB1_CKAHB_DIV1;
+ 800078c:	f241 0204 	movw	r2, #4100	@ 0x1004
+ 8000790:	f2c4 0202 	movt	r2, #16386	@ 0x4002
+ 8000794:	f241 0304 	movw	r3, #4100	@ 0x1004
+ 8000798:	f2c4 0302 	movt	r3, #16386	@ 0x4002
+ 800079c:	6812      	ldr	r2, [r2, #0]
+ 800079e:	601a      	str	r2, [r3, #0]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:371
+
+    reg_temp = RCU_CFG0;
+ 80007a0:	f241 0304 	movw	r3, #4100	@ 0x1004
+ 80007a4:	f2c4 0302 	movt	r3, #16386	@ 0x4002
+ 80007a8:	681b      	ldr	r3, [r3, #0]
+ 80007aa:	607b      	str	r3, [r7, #4]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:373
+    /* select IRC16M as system clock */
+    reg_temp &= ~RCU_CFG0_SCS;
+ 80007ac:	687b      	ldr	r3, [r7, #4]
+ 80007ae:	2203      	movs	r2, #3
+ 80007b0:	4393      	bics	r3, r2
+ 80007b2:	607b      	str	r3, [r7, #4]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:374
+    reg_temp |= RCU_CKSYSSRC_IRC16M;
+ 80007b4:	687b      	ldr	r3, [r7, #4]
+ 80007b6:	607b      	str	r3, [r7, #4]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:375
+    RCU_CFG0 = reg_temp;
+ 80007b8:	f241 0304 	movw	r3, #4100	@ 0x1004
+ 80007bc:	f2c4 0302 	movt	r3, #16386	@ 0x4002
+ 80007c0:	687a      	ldr	r2, [r7, #4]
+ 80007c2:	601a      	str	r2, [r3, #0]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:378
+
+    /* wait until IRC16M is selected as system clock */
+    while((RCU_CFG0 & RCU_CFG0_SCSS) != RCU_SCSS_IRC16M) {
+ 80007c4:	46c0      	nop			@ (mov r8, r8)
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:378 (discriminator 1)
+ 80007c6:	f241 0304 	movw	r3, #4100	@ 0x1004
+ 80007ca:	f2c4 0302 	movt	r3, #16386	@ 0x4002
+ 80007ce:	681b      	ldr	r3, [r3, #0]
+ 80007d0:	220c      	movs	r2, #12
+ 80007d2:	4013      	ands	r3, r2
+ 80007d4:	2b00      	cmp	r3, #0
+ 80007d6:	d1f6      	bne.n	80007c6 <system_clock_16m_irc16m+0x68>
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:380
+    }
+}
+ 80007d8:	46c0      	nop			@ (mov r8, r8)
+ 80007da:	46c0      	nop			@ (mov r8, r8)
+ 80007dc:	46bd      	mov	sp, r7
+ 80007de:	b002      	add	sp, #8
+ 80007e0:	bd80      	pop	{r7, pc}
+
+080007e2 <SystemCoreClockUpdate>:
+SystemCoreClockUpdate():
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:390
+    \param[in]  none
+    \param[out] none
+    \retval     none
+*/
+void SystemCoreClockUpdate(void)
+{
+ 80007e2:	b590      	push	{r4, r7, lr}
+ 80007e4:	b08f      	sub	sp, #60	@ 0x3c
+ 80007e6:	af00      	add	r7, sp, #0
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:391
+    uint32_t sws = 0U, sws0 = 0U, sws1 = 0U;
+ 80007e8:	2300      	movs	r3, #0
+ 80007ea:	633b      	str	r3, [r7, #48]	@ 0x30
+ 80007ec:	2300      	movs	r3, #0
+ 80007ee:	62fb      	str	r3, [r7, #44]	@ 0x2c
+ 80007f0:	2300      	movs	r3, #0
+ 80007f2:	62bb      	str	r3, [r7, #40]	@ 0x28
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:392
+    uint32_t pllmf = 0U, pllmf6 = 0U, pllsel = 0U, prediv = 0U, idx = 0U, clk_exp = 0U;
+ 80007f4:	2300      	movs	r3, #0
+ 80007f6:	637b      	str	r3, [r7, #52]	@ 0x34
+ 80007f8:	2300      	movs	r3, #0
+ 80007fa:	627b      	str	r3, [r7, #36]	@ 0x24
+ 80007fc:	2300      	movs	r3, #0
+ 80007fe:	623b      	str	r3, [r7, #32]
+ 8000800:	2300      	movs	r3, #0
+ 8000802:	61fb      	str	r3, [r7, #28]
+ 8000804:	2300      	movs	r3, #0
+ 8000806:	61bb      	str	r3, [r7, #24]
+ 8000808:	2300      	movs	r3, #0
+ 800080a:	617b      	str	r3, [r7, #20]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:394
+    /* exponent of AHB clock divider */
+    const uint8_t ahb_exp[16] = {0, 0, 0, 0, 0, 0, 0, 0, 1, 2, 3, 4, 6, 7, 8, 9};
+ 800080c:	1d3a      	adds	r2, r7, #4
+ 800080e:	f640 2358 	movw	r3, #2648	@ 0xa58
+ 8000812:	f6c0 0300 	movt	r3, #2048	@ 0x800
+ 8000816:	cb13      	ldmia	r3!, {r0, r1, r4}
+ 8000818:	c213      	stmia	r2!, {r0, r1, r4}
+ 800081a:	681b      	ldr	r3, [r3, #0]
+ 800081c:	6013      	str	r3, [r2, #0]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:396
+
+    sws0 = GET_BITS(RCU_CFG0, 2, 3);
+ 800081e:	f241 0304 	movw	r3, #4100	@ 0x1004
+ 8000822:	f2c4 0302 	movt	r3, #16386	@ 0x4002
+ 8000826:	681b      	ldr	r3, [r3, #0]
+ 8000828:	089b      	lsrs	r3, r3, #2
+ 800082a:	2203      	movs	r2, #3
+ 800082c:	4013      	ands	r3, r2
+ 800082e:	62fb      	str	r3, [r7, #44]	@ 0x2c
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:397
+    sws1 = (RCU_CFG1 & BIT(17)) >> 15; 
+ 8000830:	f241 032c 	movw	r3, #4140	@ 0x102c
+ 8000834:	f2c4 0302 	movt	r3, #16386	@ 0x4002
+ 8000838:	681b      	ldr	r3, [r3, #0]
+ 800083a:	0bdb      	lsrs	r3, r3, #15
+ 800083c:	2204      	movs	r2, #4
+ 800083e:	4013      	ands	r3, r2
+ 8000840:	62bb      	str	r3, [r7, #40]	@ 0x28
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:398
+    sws = ( sws0 | sws1 );
+ 8000842:	6afa      	ldr	r2, [r7, #44]	@ 0x2c
+ 8000844:	6abb      	ldr	r3, [r7, #40]	@ 0x28
+ 8000846:	4313      	orrs	r3, r2
+ 8000848:	633b      	str	r3, [r7, #48]	@ 0x30
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:399
+    switch(sws) {
+ 800084a:	6b3b      	ldr	r3, [r7, #48]	@ 0x30
+ 800084c:	2b03      	cmp	r3, #3
+ 800084e:	d024      	beq.n	800089a <SystemCoreClockUpdate+0xb8>
+ 8000850:	6b3b      	ldr	r3, [r7, #48]	@ 0x30
+ 8000852:	2b03      	cmp	r3, #3
+ 8000854:	d900      	bls.n	8000858 <SystemCoreClockUpdate+0x76>
+ 8000856:	e0a5      	b.n	80009a4 <SystemCoreClockUpdate+0x1c2>
+ 8000858:	6b3b      	ldr	r3, [r7, #48]	@ 0x30
+ 800085a:	2b02      	cmp	r3, #2
+ 800085c:	d025      	beq.n	80008aa <SystemCoreClockUpdate+0xc8>
+ 800085e:	6b3b      	ldr	r3, [r7, #48]	@ 0x30
+ 8000860:	2b02      	cmp	r3, #2
+ 8000862:	d900      	bls.n	8000866 <SystemCoreClockUpdate+0x84>
+ 8000864:	e09e      	b.n	80009a4 <SystemCoreClockUpdate+0x1c2>
+ 8000866:	6b3b      	ldr	r3, [r7, #48]	@ 0x30
+ 8000868:	b11b      	cbz	r3, 8000872 <SystemCoreClockUpdate+0x90>
+ 800086a:	6b3b      	ldr	r3, [r7, #48]	@ 0x30
+ 800086c:	2b01      	cmp	r3, #1
+ 800086e:	d00a      	beq.n	8000886 <SystemCoreClockUpdate+0xa4>
+ 8000870:	e098      	b.n	80009a4 <SystemCoreClockUpdate+0x1c2>
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:402
+    /* IRC16M is selected as CK_SYS */
+    case SEL_IRC16M:
+        SystemCoreClock = IRC16M_VALUE;
+ 8000872:	f240 0300 	movw	r3, #0
+ 8000876:	f2c2 0300 	movt	r3, #8192	@ 0x2000
+ 800087a:	f242 4200 	movw	r2, #9216	@ 0x2400
+ 800087e:	f2c0 02f4 	movt	r2, #244	@ 0xf4
+ 8000882:	601a      	str	r2, [r3, #0]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:403
+        break;
+ 8000884:	e098      	b.n	80009b8 <SystemCoreClockUpdate+0x1d6>
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:406
+    /* HXTAL is selected as CK_SYS */
+    case SEL_HXTAL:
+        SystemCoreClock = HXTAL_VALUE;
+ 8000886:	f240 0300 	movw	r3, #0
+ 800088a:	f2c2 0300 	movt	r3, #8192	@ 0x2000
+ 800088e:	f241 2200 	movw	r2, #4608	@ 0x1200
+ 8000892:	f2c0 027a 	movt	r2, #122	@ 0x7a
+ 8000896:	601a      	str	r2, [r3, #0]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:407
+        break;
+ 8000898:	e08e      	b.n	80009b8 <SystemCoreClockUpdate+0x1d6>
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:410
+    /* HXTAL is selected as CK_SYS */
+    case SEL_IRC32K:
+        SystemCoreClock = IRC32K_VALUE;
+ 800089a:	f240 0300 	movw	r3, #0
+ 800089e:	f2c2 0300 	movt	r3, #8192	@ 0x2000
+ 80008a2:	f647 5200 	movw	r2, #32000	@ 0x7d00
+ 80008a6:	601a      	str	r2, [r3, #0]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:411
+        break;
+ 80008a8:	e086      	b.n	80009b8 <SystemCoreClockUpdate+0x1d6>
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:415
+    /* PLL is selected as CK_SYS */
+    case SEL_PLL:
+        /* get the value of PLLMF[5:0] */
+        pllmf = GET_BITS(RCU_CFG0, 18, 23);
+ 80008aa:	f241 0304 	movw	r3, #4100	@ 0x1004
+ 80008ae:	f2c4 0302 	movt	r3, #16386	@ 0x4002
+ 80008b2:	681b      	ldr	r3, [r3, #0]
+ 80008b4:	0c9b      	lsrs	r3, r3, #18
+ 80008b6:	223f      	movs	r2, #63	@ 0x3f
+ 80008b8:	4013      	ands	r3, r2
+ 80008ba:	637b      	str	r3, [r7, #52]	@ 0x34
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:416
+        pllmf6 = GET_BITS(RCU_CFG0, 27, 27);
+ 80008bc:	f241 0304 	movw	r3, #4100	@ 0x1004
+ 80008c0:	f2c4 0302 	movt	r3, #16386	@ 0x4002
+ 80008c4:	681b      	ldr	r3, [r3, #0]
+ 80008c6:	0edb      	lsrs	r3, r3, #27
+ 80008c8:	2201      	movs	r2, #1
+ 80008ca:	4013      	ands	r3, r2
+ 80008cc:	627b      	str	r3, [r7, #36]	@ 0x24
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:417
+        pllmf = ((pllmf6 << 6) + pllmf);
+ 80008ce:	6a7b      	ldr	r3, [r7, #36]	@ 0x24
+ 80008d0:	019b      	lsls	r3, r3, #6
+ 80008d2:	6b7a      	ldr	r2, [r7, #52]	@ 0x34
+ 80008d4:	18d3      	adds	r3, r2, r3
+ 80008d6:	637b      	str	r3, [r7, #52]	@ 0x34
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:419
+        /* high 16 bits */
+        if(14U < pllmf) {
+ 80008d8:	6b7b      	ldr	r3, [r7, #52]	@ 0x34
+ 80008da:	2b0e      	cmp	r3, #14
+ 80008dc:	d903      	bls.n	80008e6 <SystemCoreClockUpdate+0x104>
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:420
+            pllmf += 1U;
+ 80008de:	6b7b      	ldr	r3, [r7, #52]	@ 0x34
+ 80008e0:	3301      	adds	r3, #1
+ 80008e2:	637b      	str	r3, [r7, #52]	@ 0x34
+ 80008e4:	e008      	b.n	80008f8 <SystemCoreClockUpdate+0x116>
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:421
+        } else if(15U == pllmf) {
+ 80008e6:	6b7b      	ldr	r3, [r7, #52]	@ 0x34
+ 80008e8:	2b0f      	cmp	r3, #15
+ 80008ea:	d102      	bne.n	80008f2 <SystemCoreClockUpdate+0x110>
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:422
+            pllmf = 16U;
+ 80008ec:	2310      	movs	r3, #16
+ 80008ee:	637b      	str	r3, [r7, #52]	@ 0x34
+ 80008f0:	e002      	b.n	80008f8 <SystemCoreClockUpdate+0x116>
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:424
+        } else {
+            pllmf += 2U;
+ 80008f2:	6b7b      	ldr	r3, [r7, #52]	@ 0x34
+ 80008f4:	3302      	adds	r3, #2
+ 80008f6:	637b      	str	r3, [r7, #52]	@ 0x34
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:428
+        }
+
+        /* PLL clock source selection, HXTAL or IRC16M_VALUE or IRC48M_VALUE */
+        pllsel = GET_BITS(RCU_CFG0, 16, 17);
+ 80008f8:	f241 0304 	movw	r3, #4100	@ 0x1004
+ 80008fc:	f2c4 0302 	movt	r3, #16386	@ 0x4002
+ 8000900:	681b      	ldr	r3, [r3, #0]
+ 8000902:	0c1b      	lsrs	r3, r3, #16
+ 8000904:	2203      	movs	r2, #3
+ 8000906:	4013      	ands	r3, r2
+ 8000908:	623b      	str	r3, [r7, #32]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:429
+        if(0U == pllsel) {
+ 800090a:	6a3b      	ldr	r3, [r7, #32]
+ 800090c:	b9bb      	cbnz	r3, 800093e <SystemCoreClockUpdate+0x15c>
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:430
+            prediv = (GET_BITS(RCU_CFG1, 0, 3) + 1U);
+ 800090e:	f241 032c 	movw	r3, #4140	@ 0x102c
+ 8000912:	f2c4 0302 	movt	r3, #16386	@ 0x4002
+ 8000916:	681b      	ldr	r3, [r3, #0]
+ 8000918:	220f      	movs	r2, #15
+ 800091a:	4013      	ands	r3, r2
+ 800091c:	3301      	adds	r3, #1
+ 800091e:	61fb      	str	r3, [r7, #28]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:431
+            SystemCoreClock = (IRC16M_VALUE / prediv) * pllmf;
+ 8000920:	f242 4300 	movw	r3, #9216	@ 0x2400
+ 8000924:	f2c0 03f4 	movt	r3, #244	@ 0xf4
+ 8000928:	69fa      	ldr	r2, [r7, #28]
+ 800092a:	fbb3 f3f2 	udiv	r3, r3, r2
+ 800092e:	6b7a      	ldr	r2, [r7, #52]	@ 0x34
+ 8000930:	435a      	muls	r2, r3
+ 8000932:	f240 0300 	movw	r3, #0
+ 8000936:	f2c2 0300 	movt	r3, #8192	@ 0x2000
+ 800093a:	601a      	str	r2, [r3, #0]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:439
+            SystemCoreClock = (HXTAL_VALUE / prediv) * pllmf;
+        } else {
+            prediv = (GET_BITS(RCU_CFG1, 0, 3) + 1U);
+            SystemCoreClock = (IRC48M_VALUE / prediv) * pllmf;
+        }
+        break;
+ 800093c:	e03c      	b.n	80009b8 <SystemCoreClockUpdate+0x1d6>
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:432
+        } else if(1U == pllsel) {
+ 800093e:	6a3b      	ldr	r3, [r7, #32]
+ 8000940:	2b01      	cmp	r3, #1
+ 8000942:	d117      	bne.n	8000974 <SystemCoreClockUpdate+0x192>
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:433
+            prediv = (GET_BITS(RCU_CFG1, 0, 3) + 1U);
+ 8000944:	f241 032c 	movw	r3, #4140	@ 0x102c
+ 8000948:	f2c4 0302 	movt	r3, #16386	@ 0x4002
+ 800094c:	681b      	ldr	r3, [r3, #0]
+ 800094e:	220f      	movs	r2, #15
+ 8000950:	4013      	ands	r3, r2
+ 8000952:	3301      	adds	r3, #1
+ 8000954:	61fb      	str	r3, [r7, #28]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:434
+            SystemCoreClock = (HXTAL_VALUE / prediv) * pllmf;
+ 8000956:	f241 2300 	movw	r3, #4608	@ 0x1200
+ 800095a:	f2c0 037a 	movt	r3, #122	@ 0x7a
+ 800095e:	69fa      	ldr	r2, [r7, #28]
+ 8000960:	fbb3 f3f2 	udiv	r3, r3, r2
+ 8000964:	6b7a      	ldr	r2, [r7, #52]	@ 0x34
+ 8000966:	435a      	muls	r2, r3
+ 8000968:	f240 0300 	movw	r3, #0
+ 800096c:	f2c2 0300 	movt	r3, #8192	@ 0x2000
+ 8000970:	601a      	str	r2, [r3, #0]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:439
+        break;
+ 8000972:	e021      	b.n	80009b8 <SystemCoreClockUpdate+0x1d6>
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:436
+            prediv = (GET_BITS(RCU_CFG1, 0, 3) + 1U);
+ 8000974:	f241 032c 	movw	r3, #4140	@ 0x102c
+ 8000978:	f2c4 0302 	movt	r3, #16386	@ 0x4002
+ 800097c:	681b      	ldr	r3, [r3, #0]
+ 800097e:	220f      	movs	r2, #15
+ 8000980:	4013      	ands	r3, r2
+ 8000982:	3301      	adds	r3, #1
+ 8000984:	61fb      	str	r3, [r7, #28]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:437
+            SystemCoreClock = (IRC48M_VALUE / prediv) * pllmf;
+ 8000986:	f646 4300 	movw	r3, #27648	@ 0x6c00
+ 800098a:	f2c0 23dc 	movt	r3, #732	@ 0x2dc
+ 800098e:	69fa      	ldr	r2, [r7, #28]
+ 8000990:	fbb3 f3f2 	udiv	r3, r3, r2
+ 8000994:	6b7a      	ldr	r2, [r7, #52]	@ 0x34
+ 8000996:	435a      	muls	r2, r3
+ 8000998:	f240 0300 	movw	r3, #0
+ 800099c:	f2c2 0300 	movt	r3, #8192	@ 0x2000
+ 80009a0:	601a      	str	r2, [r3, #0]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:439
+        break;
+ 80009a2:	e009      	b.n	80009b8 <SystemCoreClockUpdate+0x1d6>
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:442
+    /* IRC16M is selected as CK_SYS */
+    default:
+        SystemCoreClock = IRC16M_VALUE;
+ 80009a4:	f240 0300 	movw	r3, #0
+ 80009a8:	f2c2 0300 	movt	r3, #8192	@ 0x2000
+ 80009ac:	f242 4200 	movw	r2, #9216	@ 0x2400
+ 80009b0:	f2c0 02f4 	movt	r2, #244	@ 0xf4
+ 80009b4:	601a      	str	r2, [r3, #0]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:443
+        break;
+ 80009b6:	46c0      	nop			@ (mov r8, r8)
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:446
+    }
+    /* calculate AHB clock frequency */
+    idx = GET_BITS(RCU_CFG0, 4, 7);
+ 80009b8:	f241 0304 	movw	r3, #4100	@ 0x1004
+ 80009bc:	f2c4 0302 	movt	r3, #16386	@ 0x4002
+ 80009c0:	681b      	ldr	r3, [r3, #0]
+ 80009c2:	091b      	lsrs	r3, r3, #4
+ 80009c4:	220f      	movs	r2, #15
+ 80009c6:	4013      	ands	r3, r2
+ 80009c8:	61bb      	str	r3, [r7, #24]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:447
+    clk_exp = ahb_exp[idx];
+ 80009ca:	1d3a      	adds	r2, r7, #4
+ 80009cc:	69bb      	ldr	r3, [r7, #24]
+ 80009ce:	18d3      	adds	r3, r2, r3
+ 80009d0:	781b      	ldrb	r3, [r3, #0]
+ 80009d2:	617b      	str	r3, [r7, #20]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:448
+    SystemCoreClock >>= clk_exp;
+ 80009d4:	f240 0300 	movw	r3, #0
+ 80009d8:	f2c2 0300 	movt	r3, #8192	@ 0x2000
+ 80009dc:	681a      	ldr	r2, [r3, #0]
+ 80009de:	697b      	ldr	r3, [r7, #20]
+ 80009e0:	40da      	lsrs	r2, r3
+ 80009e2:	f240 0300 	movw	r3, #0
+ 80009e6:	f2c2 0300 	movt	r3, #8192	@ 0x2000
+ 80009ea:	601a      	str	r2, [r3, #0]
+D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c:449
+}
+ 80009ec:	46c0      	nop			@ (mov r8, r8)
+ 80009ee:	46bd      	mov	sp, r7
+ 80009f0:	b00f      	add	sp, #60	@ 0x3c
+ 80009f2:	bd90      	pop	{r4, r7, pc}
+
+080009f4 <__libc_init_array>:
+__libc_init_array():
+ 80009f4:	b570      	push	{r4, r5, r6, lr}
+ 80009f6:	2500      	movs	r5, #0
+ 80009f8:	4c0d      	ldr	r4, [pc, #52]	@ (8000a30 <__libc_init_array+0x3c>)
+ 80009fa:	4b0e      	ldr	r3, [pc, #56]	@ (8000a34 <__libc_init_array+0x40>)
+ 80009fc:	1ae4      	subs	r4, r4, r3
+ 80009fe:	10a4      	asrs	r4, r4, #2
+ 8000a00:	42a5      	cmp	r5, r4
+ 8000a02:	d109      	bne.n	8000a18 <__libc_init_array+0x24>
+ 8000a04:	2500      	movs	r5, #0
+ 8000a06:	f000 f81b 	bl	8000a40 <_init>
+ 8000a0a:	4c0b      	ldr	r4, [pc, #44]	@ (8000a38 <__libc_init_array+0x44>)
+ 8000a0c:	4b0b      	ldr	r3, [pc, #44]	@ (8000a3c <__libc_init_array+0x48>)
+ 8000a0e:	1ae4      	subs	r4, r4, r3
+ 8000a10:	10a4      	asrs	r4, r4, #2
+ 8000a12:	42a5      	cmp	r5, r4
+ 8000a14:	d106      	bne.n	8000a24 <__libc_init_array+0x30>
+ 8000a16:	bd70      	pop	{r4, r5, r6, pc}
+ 8000a18:	4a06      	ldr	r2, [pc, #24]	@ (8000a34 <__libc_init_array+0x40>)
+ 8000a1a:	00ab      	lsls	r3, r5, #2
+ 8000a1c:	589b      	ldr	r3, [r3, r2]
+ 8000a1e:	4798      	blx	r3
+ 8000a20:	3501      	adds	r5, #1
+ 8000a22:	e7ed      	b.n	8000a00 <__libc_init_array+0xc>
+ 8000a24:	4a05      	ldr	r2, [pc, #20]	@ (8000a3c <__libc_init_array+0x48>)
+ 8000a26:	00ab      	lsls	r3, r5, #2
+ 8000a28:	589b      	ldr	r3, [r3, r2]
+ 8000a2a:	4798      	blx	r3
+ 8000a2c:	3501      	adds	r5, #1
+ 8000a2e:	e7f0      	b.n	8000a12 <__libc_init_array+0x1e>
+ 8000a30:	08000a68 	.word	0x08000a68
+ 8000a34:	08000a68 	.word	0x08000a68
+ 8000a38:	08000a6c 	.word	0x08000a6c
+ 8000a3c:	08000a68 	.word	0x08000a68
+
+08000a40 <_init>:
+_init():
+ 8000a40:	b5f8      	push	{r3, r4, r5, r6, r7, lr}
+ 8000a42:	46c0      	nop			@ (mov r8, r8)
+ 8000a44:	bcf8      	pop	{r3, r4, r5, r6, r7}
+ 8000a46:	bc08      	pop	{r3}
+ 8000a48:	469e      	mov	lr, r3
+ 8000a4a:	4770      	bx	lr
+
+08000a4c <_fini>:
+_fini():
+ 8000a4c:	b5f8      	push	{r3, r4, r5, r6, r7, lr}
+ 8000a4e:	46c0      	nop			@ (mov r8, r8)
+ 8000a50:	bcf8      	pop	{r3, r4, r5, r6, r7}
+ 8000a52:	bc08      	pop	{r3}
+ 8000a54:	469e      	mov	lr, r3
+ 8000a56:	4770      	bx	lr

@@ -1,0 +1,201 @@
+{
+	"globsDependent" : 
+	[
+		{
+			"expression" : "D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/*.c",
+			"paths" : 
+			[
+				"D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/syscalls.c",
+				"D:/GD32/IPK_TinyML/my-gd32-project/Firmware/CMSIS/GD/GD32L23x/Source/system_gd32l23x.c"
+			],
+			"recurse" : true
+		},
+		{
+			"expression" : "D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/*.c",
+			"paths" : 
+			[
+				"D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_adc.c",
+				"D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_can.c",
+				"D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_cau.c",
+				"D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_cau_aes.c",
+				"D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_cau_des.c",
+				"D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_cau_tdes.c",
+				"D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_cmp.c",
+				"D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_crc.c",
+				"D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_ctc.c",
+				"D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_dac.c",
+				"D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_dbg.c",
+				"D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_dma.c",
+				"D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_exti.c",
+				"D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_fmc.c",
+				"D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_fwdgt.c",
+				"D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_gpio.c",
+				"D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_i2c.c",
+				"D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_lptimer.c",
+				"D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_lpuart.c",
+				"D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_misc.c",
+				"D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_pmu.c",
+				"D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_rcu.c",
+				"D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_rtc.c",
+				"D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_slcd.c",
+				"D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_spi.c",
+				"D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_syscfg.c",
+				"D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_timer.c",
+				"D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_trng.c",
+				"D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_usart.c",
+				"D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_vref.c",
+				"D:/GD32/IPK_TinyML/my-gd32-project/Firmware/GD32L23x_standard_peripheral/Source/gd32l23x_wwdgt.c"
+			],
+			"recurse" : true
+		},
+		{
+			"expression" : "D:/GD32/IPK_TinyML/my-gd32-project/gcc_startup/*.S",
+			"paths" : 
+			[
+				"D:/GD32/IPK_TinyML/my-gd32-project/gcc_startup/startup_gd32l233.S"
+			],
+			"recurse" : true
+		},
+		{
+			"expression" : "D:/GD32/IPK_TinyML/my-gd32-project/gcc_startup/*.c",
+			"paths" : [],
+			"recurse" : true
+		},
+		{
+			"expression" : "D:/GD32/IPK_TinyML/my-gd32-project/gcc_startup/*.s",
+			"paths" : 
+			[
+				"D:/GD32/IPK_TinyML/my-gd32-project/gcc_startup/startup_gd32l233.S"
+			],
+			"recurse" : true
+		},
+		{
+			"expression" : "D:/GD32/IPK_TinyML/my-gd32-project/src/*.c",
+			"paths" : 
+			[
+				"D:/GD32/IPK_TinyML/my-gd32-project/src/gd32l23x_eval.c",
+				"D:/GD32/IPK_TinyML/my-gd32-project/src/gd32l23x_it.c",
+				"D:/GD32/IPK_TinyML/my-gd32-project/src/main.c",
+				"D:/GD32/IPK_TinyML/my-gd32-project/src/systick.c"
+			],
+			"recurse" : true
+		}
+	],
+	"inputs" : 
+	[
+		{
+			"path" : "CMakeLists.txt"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/Release/CMakeFiles/4.4.4/CMakeSystem.cmake"
+		},
+		{
+			"path" : "arm-none-eabi-gcc.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/tools/mingw64/share/cmake-4.4/Modules/CMakeSystemSpecificInitialize.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/Release/CMakeFiles/4.4.4/CMakeCCompiler.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "build/Release/CMakeFiles/4.4.4/CMakeASMCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/tools/mingw64/share/cmake-4.4/Modules/CMakeSystemSpecificInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/tools/mingw64/share/cmake-4.4/Modules/CMakeGenericSystem.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/tools/mingw64/share/cmake-4.4/Modules/CMakeInitializeConfigs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/tools/mingw64/share/cmake-4.4/Modules/Platform/Generic.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/tools/mingw64/share/cmake-4.4/Modules/CMakeCInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/tools/mingw64/share/cmake-4.4/Modules/CMakeLanguageInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/tools/mingw64/share/cmake-4.4/Modules/Compiler/GNU-C.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/tools/mingw64/share/cmake-4.4/Modules/Compiler/GNU.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/tools/mingw64/share/cmake-4.4/Modules/Compiler/CMakeCommonCompilerMacros.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/tools/mingw64/share/cmake-4.4/Modules/Platform/Generic.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/tools/mingw64/share/cmake-4.4/Modules/CMakeCommonLanguageInclude.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/tools/mingw64/share/cmake-4.4/Modules/Internal/CMakeCLinkerInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/tools/mingw64/share/cmake-4.4/Modules/Internal/CMakeCommonLinkerInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/tools/mingw64/share/cmake-4.4/Modules/CMakeASMInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/tools/mingw64/share/cmake-4.4/Modules/Compiler/GNU-ASM.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/tools/mingw64/share/cmake-4.4/Modules/Compiler/GNU.cmake"
+		}
+	],
+	"kind" : "cmakeFiles",
+	"paths" : 
+	{
+		"build" : "D:/GD32/IPK_TinyML/my-gd32-project/build/Release",
+		"source" : "D:/GD32/IPK_TinyML/my-gd32-project"
+	},
+	"version" : 
+	{
+		"major" : 1,
+		"minor" : 1
+	}
+}
